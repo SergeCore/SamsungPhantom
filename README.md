@@ -1,4 +1,14 @@
-# Samsung GhostMode · SergeCore
+<div align="center">
+
+# Samsung GhostMode
+
+**by SergeCore**
+
+Mobile availability control for Samsung Galaxy
+
+`Android` · `One UI` · `Root / Shizuku` · `Beta`
+
+</div>
 
 [Русский](README.ru.md) | [Releases](https://github.com/SergeCore/SamsungGhostMode/releases) | [Support](https://github.com/SergeCore/SamsungGhostMode/issues) | [Developer](https://github.com/SergeCore)
 
@@ -8,7 +18,7 @@ Samsung GhostMode is an independent Android utility focused on Samsung Galaxy de
 
 > Development preview / beta candidate. No approved public APK is available yet. Do not rely on GhostMode for emergency availability.
 
-## Features
+## Features at a glance
 - Samsung-focused Ghost Mode, with authorized Root or Shizuku access.
 - Per-SIM controls and physical SIM/eSIM presentation.
 - Timers, schedules, home-screen widgets and Quick Settings shortcuts.
@@ -29,3 +39,9 @@ Install only an approved signed APK from [Releases](https://github.com/SergeCore
 Independent modified derivative of [Foxlape/GhostMode](https://github.com/Foxlape/GhostMode). Original upstream work is licensed under Apache 2.0; applicable notices and licenses are retained. SergeCore modifications are distributed as a closed-source application. This repository distributes documentation and approved APKs, not the application source. See [NOTICE](NOTICE), [LICENSE](LICENSE) and [Shizuku MIT notice](SHIZUKU-LICENSE.txt).
 
 Samsung, Galaxy and One UI identify the target platform. No affiliation or endorsement is implied.
+
+## Engineering and quality
+
+[Version history](CHANGELOG.md) · [Changeset catalogue](docs/DEVELOPMENT-HISTORY.md) · [Reconstructed monthly timeline](docs/DEVELOPMENT-TIMELINE.md) · [Test evidence](docs/VERIFICATION.md).
+
+Internal candidate 0.3.20 passed 254 JVM tests per build variant across three variants. This is historical evidence, not certification of the current candidate.
