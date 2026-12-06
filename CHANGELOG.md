@@ -16,3 +16,7 @@ Curated engineering milestones from documented candidates; not a list of publish
 - Восстановление с привязкой к прошивке, механизм подписи, ограничение привилегированных операций, защита расписания, локализация и виджеты.
 
 Earlier upstream history belongs to [Foxlape/GhostMode](https://github.com/Foxlape/GhostMode). No backdated development entries have been added. / Более ранняя история относится к оригинальному проекту. Записи задним числом не создавались.
+
+## Detailed changeset catalogue / Подробный каталог
+
+[Four-stage retrospective / Ретроспектива по четырём этапам](docs/DEVELOPMENT-HISTORY.md).
