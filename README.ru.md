@@ -1,13 +1,16 @@
 <div align="center">
 
-# Samsung GhostMode
-**by SergeCore**
+<img src="assets/banner.svg" alt="Samsung GhostMode by SergeCore" width="100%" />
 
-### Оставайтесь онлайн. Управляйте своей доступностью.
+# Samsung GhostMode
+
+**Оставайтесь онлайн. Управляйте своей доступностью.**
 
 `Samsung Galaxy` · `One UI` · `Root / Shizuku` · `Beta`
 
 [English](README.md) · [Скачать / Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [История версий](CHANGELOG.md) · [Поддержка](https://github.com/SergeCore/SamsungGhostMode/issues)
+
+[Все версии](https://github.com/SergeCore/SamsungGhostMode/releases) · [Теги](https://github.com/SergeCore/SamsungGhostMode/tags)
 
 </div>
 
