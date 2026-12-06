@@ -33,7 +33,7 @@ Primary validation target: Galaxy S23 Ultra SM-S918B. Other Galaxy devices, firm
 ## Downloads and help
 Install only an approved signed APK from [Releases](https://github.com/SergeCore/SamsungGhostMode/releases). No download is promised until the release is approved. Verify the SHA-256 and signing certificate against the corresponding release notes. Do not update, uninstall or change SIM profiles while GhostMode is active or recovery is pending.
 
-[User guide](docs/USER-GUIDE.md) · [Verification](docs/VERIFICATION.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
+[User guide](docs/USER-GUIDE.md) · [Verification](docs/VERIFICATION.md) · [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
 
 ## Credits and distribution
 Independent modified derivative of [Foxlape/GhostMode](https://github.com/Foxlape/GhostMode). Original upstream work is licensed under Apache 2.0; applicable notices and licenses are retained. SergeCore modifications are distributed as a closed-source application. This repository distributes documentation and approved APKs, not the application source. See [NOTICE](NOTICE), [LICENSE](LICENSE) and [Shizuku MIT notice](SHIZUKU-LICENSE.txt).
@@ -42,6 +42,6 @@ Samsung, Galaxy and One UI identify the target platform. No affiliation or endor
 
 ## Engineering and quality
 
-[Version history](CHANGELOG.md) · [Changeset catalogue](docs/DEVELOPMENT-HISTORY.md) · [Reconstructed monthly timeline](docs/DEVELOPMENT-TIMELINE.md) · [Test evidence](docs/VERIFICATION.md).
+[Version history](CHANGELOG.md) · [Test evidence](docs/VERIFICATION.md).
 
 Internal candidate 0.3.20 passed 254 JVM tests per build variant across three variants. This is historical evidence, not certification of the current candidate.
