@@ -1,45 +1,37 @@
 # Release status / Статус выпуска
 
 **Updated / Обновлено:** 2026-12-07  
-**Current candidate / Текущий кандидат:** Samsung Phantom 0.3.41-access-beta.39
-
-This document describes release preparation, not a published release or an automatic-update feed. / Документ описывает подготовку, а не опубликованный релиз или канал автообновления.
+**Candidate / Кандидат:** Samsung Phantom 0.3.42-access-beta.40 (342)
 
 | Field / Поле | Value / Значение |
 | --- | --- |
-| Version name | `0.3.41-access-beta.39` |
-| Version code | `341` |
 | Channel / Канал | Access Beta |
-| Application ID | `com.sergecore.samsungghostmode.accessbeta` |
-| Build / Сборка | R8, APK Signature Scheme v2 (operator-reported) |
-| APK SHA-256 (reported / по отчёту) | `c8ca3af88be4d5530414c6dfcfa6afa269e869bff91bf22158479e4b81435a13` |
-| Signing certificate SHA-256 (reported / по отчёту) | `256acde79c2f7384c217c5fd06b161e43f798ac5656ee9aaf0578fac1dd62c17` |
-| Embedded build time (reported / по отчёту) | 2026-12-07 11:42:33 UTC |
-| Nominal expiry / Расчётное окончание | 2026-12-21 11:42:33 UTC |
+| Package | `com.sergecore.samsungghostmode.accessbeta` |
+| Build / Сборка | Signed APK v2, R8 |
+| Asset / Файл | `Samsung-Phantom-0.3.42-AccessBeta.apk` (2740785 bytes) |
+| APK SHA-256 | `38fae31d96d79b32b2ea679000f91edb0ddab2cf39082015e7a83ce755b749c5` |
+| Beta certificate SHA-256 | `256acde79c2f7384c217c5fd06b161e43f798ac5656ee9aaf0578fac1dd62c17` |
+| Issued / Собран | 2026-12-07 13:11:59 UTC |
+| Nominal expiry / Расчётное окончание | 2026-12-21 13:11:59 UTC |
 | Public download / Публичное скачивание | Not published / Не опубликовано |
-| Planned tag / Планируемый тег | `v0.3.41` |
-| Asset name and size / Имя и размер APK | Confirm from exact file before upload / Сверить с файлом |
+| Planned tag / Планируемый тег | `v0.3.42` (not published / не опубликован) |
 | Stable release / Стабильный выпуск | None / Нет |
 
 ## Readiness checklist / Готовность
 
-- [x] Final brand: Samsung Phantom, short label Phantom.
-- [x] Dynamic launcher source and signed internal candidate reported.
-- [x] Android/JVM 388, Python 24, screenshots and lint without errors reported.
-- [x] Static 0.3.40 fallback retained for internal testing.
-- [x] Bilingual storefront, release notes, compatibility, FAQ and version history prepared.
-- [ ] Confirm exact APK bytes, size, actual filename, package ID and certificate against the reported metadata.
-- [ ] Complete physical Samsung acceptance: calls/data/SMS, OFF and recovery, timers, SIM/eSIM changes, diagnostics, launcher migration and update paths.
-- [ ] Review the distribution history and APK for confidential information, third-party notices and redistribution rights; preserve upstream attribution and license. No source disclosure.
-- [ ] Obtain explicit publication sign-off; verify the current beta is still valid.
-- [ ] Create the approved distribution tag and GitHub pre-release with exact tested APK, checksum file and applicable notices.
-- [ ] Verify public access, download integrity and upgrade with the actual published asset.
+- [x] Signed APK, package/version, hash, certificate, expiry, and license assets verified.
+- [x] 541 Android/JVM, 24 Python, screenshots, lint 0 errors (140 warnings).
+- [x] Bilingual storefront and notes, with 0.3.41 and 0.3.40 retained as internal fallbacks.
+- [ ] Physical Samsung acceptance: cold-launch language, calls/SMS/data, OFF and recovery, timers, SIM/eSIM, diagnostics, launcher migration, widgets and upgrade.
+- [ ] Review distribution history and assets for confidential data, third-party notices and distribution rights before any public release.
+- [ ] Obtain publication sign-off; verify the tested build is still valid. Publish the exact APK, checksums and license notices, then verify the download.
 
 ## Versions and tags / Версии и теги
 
 | Version / Версия | Actual build status / Фактический статус | Distribution tag / Тег распространения |
 | --- | --- | --- |
-| 0.3.41 / 341 | Signed internal Access Beta .39; candidate for first public pre-release / Подписанная внутренняя бета | `v0.3.41` — planned, not confirmed created / Запланирован |
+| 0.3.42 / 342 | Signed Access Beta .40; device acceptance pending / Подписанный кандидат, приёмка открыта | `v0.3.42` — planned / Запланирован |
+| 0.3.41 / 341 | Signed internal Access Beta .39 fallback / Подписанная резервная бета | No public tag / Без публичного тега |
 | 0.3.40 / 340 | Signed internal Access Beta .38, static fallback / Внутренняя резервная сборка | No public release tag planned / Не планируется |
 | 0.3.39 / 339 | Superseded brand/source candidate / Заменённый кандидат | None planned / Не планируется |
 | 0.3.38 / 338 | Internal widget candidate / Внутренний кандидат | None planned |
@@ -50,4 +42,4 @@ Use `vX.Y.Z` for approved distribution commits, mark Access Beta as a GitHub pre
 
 Использовать `vX.Y.Z` для одобренной витрины, Access Beta отмечать как предварительный релиз. Не перемещать опубликованный тег и не заменять APK под тем же номером версии. Для новой отличающейся сборки использовать возрастающий versionCode. Не ссылать теги витрины на закрытые исходники. Старые кандидаты остаются историей разработки, а не фиктивными публичными релизами.
 
-[Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [Tags](https://github.com/SergeCore/SamsungGhostMode/tags) · [Prepared notes](releases/0.3.41-access-beta.39.md)
+[Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [Tags](https://github.com/SergeCore/SamsungGhostMode/tags) · [Prepared notes](releases/0.3.42-access-beta.40.md)

@@ -6,6 +6,7 @@ Updated 2026-12-07. Build operator reports are distinguished from physical-devic
 
 | Candidate | Android/JVM (including screenshots) | Python | Lint | Build |
 | --- | ---: | ---: | --- | --- |
+| 0.3.42 / 342 | 541 passed | 24 passed | 0 errors, 140 warnings | Signed Access Beta .40, R8, APK v2 |
 | 0.3.41 / 341 | 388 passed | 24 passed | 0 errors, 153 warnings | Signed Access Beta .39, R8, APK v2 |
 | 0.3.40 / 340 | 378 passed | 24 passed | 0 errors, 148 warnings | Signed Access Beta .38, R8 |
 | 0.3.37 / 337 | 375 passed | 24 passed | 0 errors, 145 warnings | Signed Access Beta .35, R8, APK v2 |
@@ -15,6 +16,8 @@ Updated 2026-12-07. Build operator reports are distinguished from physical-devic
 0.3.41: 8/8 проверок политики иконки, 1/1 тест манифеста на симулированном Android API 28. По отчёту, APK содержит четыре alias, изначально включён только default, MainActivity доступна напрямую. Перед подписанной сборкой исправлены ошибки lint для API Android 13. Предупреждения lint остаются. Это не сертификация физического Samsung.
 
 [Exact candidate fingerprint and publication checklist](RELEASE-STATUS.md)
+
+0.3.42: localized resources for all 16 language settings checked at runtime on simulated Android 9, 14 and 15; Compose navigation verified with English, Indonesian and Russian. Includes per-code home-network tests and screenshot regressions. Physical One UI acceptance remains open. / Проверено разрешение строк всех 16 языков на симулированных Android 9, 14 и 15, навигация на английском, индонезийском и русском, коды домашних сетей и тесты скриншотов. Приёмка на физическом Samsung ещё открыта.
 
 ## Historical internal evidence / Исторические результаты
 

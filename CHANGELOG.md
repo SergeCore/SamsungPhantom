@@ -1,11 +1,12 @@
 # Changelog / История версий
 
-**Updated / Обновлено: 2026-12-07.** All versions listed below are recorded internal development milestones or test candidates, not retroactive public releases. The first public pre-release tag is planned for 0.3.41 after approval. / Все версии — зафиксированные внутренние этапы и тестовые кандидаты, а не ранее опубликованные релизы. Первый публичный предварительный тег планируется для 0.3.41 после приёмки. No entry is invented for an undocumented version number. / Для версий без подтверждённой записи история не выдумывается.
+**Updated / Обновлено: 2026-12-07.** All versions listed below are recorded internal development milestones or test candidates, not retroactive public releases. The first public pre-release tag is planned for 0.3.42 after approval. / Все версии — зафиксированные внутренние этапы и тестовые кандидаты, а не ранее опубликованные релизы. Первый публичный предварительный тег планируется для 0.3.42 после приёмки. No entry is invented for an undocumented version number. / Для версий без подтверждённой записи история не выдумывается.
 
 ## Current and recent candidates / Текущие и предыдущие кандидаты
 
 | Version | Status / Статус | Changes / Изменения |
 | --- | --- | --- |
+| 0.3.42 / 342 | Signed Access Beta .40 candidate / Подписанный кандидат | 44 carrier marks, 63 PLMNs, 19 markets; Bahasa Indonesia resolution fix; 541 Android/JVM + 24 Python. / Иконки операторов и исправление индонезийского. |
 | 0.3.41 / 341 | Access Beta .39 — signed candidate / подписанный кандидат | Dynamic launcher, 16-language setting, Android 13 API compatibility; 388 Android/JVM + 24 Python, lint 0 errors. / Динамическая иконка, 16 языков, исправление совместимости API; итоговая физическая приёмка открыта. |
 | 0.3.40 / 340 | Access Beta .38 — signed internal / подписанная внутренняя | Samsung Phantom final brand; static launcher fallback; 378 Android/JVM + 24 Python. / Финальный бренд, статическая резервная иконка. |
 | 0.3.39 / 339 | Source candidate, superseded / заменённый кандидат | Short label Phantom and interim Samsung Edition branding; preserve widgets and motion. / Короткое имя и промежуточный бренд; сохранены виджеты и анимация. |

@@ -8,7 +8,7 @@
 
 *by Serge · SergeCore*
 
-`Samsung / One UI` · `Root or Shizuku` · `Access Beta 0.3.41` · `16 languages`
+`Samsung / One UI` · `Root or Shizuku` · `Access Beta 0.3.42` · `16 languages`
 
 [Русский](README.ru.md) · [Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [Version history](CHANGELOG.md) · [Guide](docs/USER-GUIDE.md) · [Support](https://github.com/SergeCore/SamsungGhostMode/issues)
 
@@ -16,22 +16,22 @@
 
 ---
 
-## Access Beta — 0.3.41
+## Access Beta — 0.3.42
 
 | Release information | Status |
 | --- | --- |
-| Candidate | **0.3.41-access-beta.39** (341) |
+| Candidate | **0.3.42-access-beta.40** (342) |
 | Channel | Access Beta · pre-release |
-| Build | Signed, minified R8 APK reported by build operator |
-| Automated checks | 388 Android/JVM including screenshots; 24 Python; lint: 0 errors (153 warnings) |
+| Build | Verified signed APK, minified with R8 |
+| Automated checks | 541 Android/JVM including screenshots; 24 Python; lint: 0 errors (140 warnings) |
 | Samsung device acceptance | Final checklist not yet completed |
 | Download | Private test build delivered; **no approved public APK yet** |
-| Planned public tag | `v0.3.41` — pending approval and publication |
-| Previous internal build | 0.3.40 — signed static-icon fallback |
+| Planned public tag | `v0.3.42` — pending approval and publication |
+| Fallback test builds | 0.3.41 (dynamic) and 0.3.40 (static) |
 
-[Release status & tag policy](docs/RELEASE-STATUS.md) · [Prepared release notes](docs/releases/0.3.41-access-beta.39.md) · [Verification](docs/VERIFICATION.md) · [Tags](https://github.com/SergeCore/SamsungGhostMode/tags)
+[Release status & tag policy](docs/RELEASE-STATUS.md) · [Prepared release notes](docs/releases/0.3.42-access-beta.40.md) · [Verification](docs/VERIFICATION.md) · [Tags](https://github.com/SergeCore/SamsungGhostMode/tags)
 
-> Access Beta is time-limited to 14 days from its embedded build time, not from installation. The reported candidate was built on 7 December 2026 at 11:42:33 UTC; nominal expiry is 21 December 2026 at 11:42:33 UTC. An expired or invalid-clock beta can restrict activation. Manual OFF and recovery remain available through their existing access and safety checks.
+> Access Beta is time-limited to 14 days from build time, not installation: **2026-12-07 13:11:59 UTC → 2026-12-21 13:11:59 UTC**. This remains a test APK until device acceptance. An expired or invalid-clock beta can restrict activation; OFF and recovery retain their existing safeguards.
 
 ## What is Samsung Phantom?
 
@@ -80,6 +80,11 @@ Explore the Phantom interface. Click an image for full size.
 
 Screenshots illustrate the interface; they do not establish the exact APK version, modem behavior or launcher migration acceptance.
 
+### What’s new in 0.3.42
+
+- 44 monochrome carrier marks for 63 home-network codes in 19 markets.
+- Fixed English fallback when Bahasa Indonesia is selected.
+
 ### New in 0.3.41 — dynamic app icon
 
 Phantom can change the launcher artwork based on confirmed mode state: sleeping, active, recovery and error. The optional switch is in **Settings → Appearance**, disabled by default. Busy transitions retain the last stable icon; the launcher icon is not continuously animated. Changes are event-driven, including timer-driven state changes, without periodic polling or extra permissions.
@@ -123,6 +128,7 @@ Kotlin · Jetpack Compose · Android
 
 | Version | Android/JVM | Python | Status |
 | --- | ---: | ---: | --- |
+| 0.3.42 | 541 | 24 | Signed candidate; device acceptance pending |
 | 0.3.41 | 388 | 24 | Signed internal beta; public release gate open |
 | 0.3.40 | 378 | 24 | Signed internal static-icon build |
 | 0.3.37 | 375 | 24 | Signed internal visual-polish build |

@@ -1,6 +1,6 @@
 # Samsung Phantom — User guide / Руководство
 
-Current candidate: Access Beta 0.3.41, 14 days from embedded build time. See [release status](RELEASE-STATUS.md). / Текущий кандидат: Access Beta 0.3.41, 14 дней с момента сборки.
+Current candidate: Access Beta 0.3.42, 14 days from embedded build time. See [release status](RELEASE-STATUS.md). / Текущий кандидат: Access Beta 0.3.42, 14 дней с момента сборки.
 
 1. Obtain the approved APK from Releases and verify its checksum and signer. / Получите одобренный APK из Releases и проверьте хеш и подпись.
 2. Install on your own compatible Samsung device. Before activation, confirm ordinary calls, SMS and mobile data, and keep a separate working line. / Установите на совместимое собственное устройство, проверьте звонки, SMS и интернет, обеспечьте резервную связь.
