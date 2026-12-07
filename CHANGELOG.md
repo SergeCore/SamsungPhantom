@@ -69,4 +69,4 @@
 
 Historical status statements above refer to those checkpoints. Later test results do not retroactively certify them. / Исторические статусы относятся к своим контрольным точкам; новые тесты не сертифицируют их задним числом.
 
-[Release status and tag plan](docs/RELEASE-STATUS.md) · [Verification](docs/VERIFICATION.md) · [Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [Tags](https://github.com/SergeCore/SamsungGhostMode/tags)
+[Release status and tag plan](docs/RELEASE-STATUS.md) · [Verification](docs/VERIFICATION.md) · [Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [Tags](https://github.com/SergeCore/SamsungPhantom/tags)

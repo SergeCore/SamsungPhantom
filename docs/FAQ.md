@@ -28,4 +28,4 @@ First turn OFF and verify restoration. Android package identity and signer must 
 14 days from embedded build time. See [release status](RELEASE-STATUS.md) for the candidate's actual reported timestamp. Expiration restricts activation; manual OFF and emergency recovery remain governed by existing safeguards. / 14 дней с момента сборки; точное время указано в статусе. Окончание срока ограничивает активацию; выключение и восстановление сохраняют существующие проверки.
 
 **Where can I download it? / Где скачать?**  
-Only approved assets in [Releases](https://github.com/SergeCore/SamsungGhostMode/releases) when public distribution opens. No stable release or public APK is confirmed yet. Do not use unofficial repacks. / Только одобренные файлы в Releases после открытия распространения. Публичный APK и стабильный выпуск пока не подтверждены.
+Only approved assets in [Releases](https://github.com/SergeCore/SamsungPhantom/releases) when public distribution opens. No stable release or public APK is confirmed yet. Do not use unofficial repacks. / Только одобренные файлы в Releases после открытия распространения. Публичный APK и стабильный выпуск пока не подтверждены.

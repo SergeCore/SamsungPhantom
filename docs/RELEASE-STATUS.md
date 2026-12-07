@@ -50,4 +50,4 @@ Use `vX.Y.Z` for approved distribution commits, mark Access Beta as a GitHub pre
 
 Использовать `vX.Y.Z` для одобренной витрины, Access Beta отмечать как предварительный релиз. Не перемещать опубликованный тег и не заменять APK под тем же номером версии. Для новой отличающейся сборки использовать возрастающий versionCode. Не ссылать теги витрины на закрытые исходники. Старые кандидаты остаются историей разработки, а не фиктивными публичными релизами.
 
-[Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [Tags](https://github.com/SergeCore/SamsungGhostMode/tags) · [Prepared notes](releases/0.3.41-access-beta.39.md)
+[Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [Tags](https://github.com/SergeCore/SamsungPhantom/tags) · [Prepared notes](releases/0.3.41-access-beta.39.md)
