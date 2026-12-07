@@ -1,14 +1,48 @@
 # Changelog / История версий
 
-The entries below describe prior internal betas, not public releases. / Перечисленные ниже версии были внутренними бетами, а не публичными релизами.
+## [0.3.46 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46) — 7 декабря 2026
 
-| Version | Изменения | Changes |
-| --- | --- | --- |
-| 0.3.45 | Динамический ярлык быстрее обновляется после ухода в фон. | Faster dynamic launcher icon refresh after leaving the foreground. |
-| 0.3.44 | Ярлык не меняется, пока окно приложения открыто. | Launcher icon stays put while the app window is visible. |
-| 0.3.43 | Название Samsung Phantom; открытая диагностика обновляется при смене SIM/eSIM. | Samsung Phantom identity; open diagnostics refreshes when SIM/eSIM changes. |
-| 0.3.42 | Добавлены монохромные значки операторов. Исправлен индонезийский интерфейс. | Added monochrome carrier icons and fixed Bahasa Indonesia UI. |
-| 0.3.41 | Добавлена опциональная динамическая иконка, по умолчанию выключена. | Added the opt-in dynamic launcher icon, off by default. |
+Первый публичный выпуск / First public release.
+
+- **Добавлено / Added:** уведомление внутри Phantom о новой бете и загрузка обновления из приложения. / In-app beta update notices and downloads.
+- **Изменено / Changed:** значок меняется после выхода из приложения; опция выключена по умолчанию. / Optional dynamic icon changes only after you leave the app.
+- **Исправлено / Fixed:** открытая диагностика обновляет оператора при смене SIM/eSIM. / Open Diagnostics refreshes the carrier after switching SIM/eSIM.
+
+## Внутренние версии / Internal builds
+
+Внутренние сборки не считаются публичными релизами. Пропущенные номера без подтверждённых заметок опущены.
+
+| Версия / Version | Что изменилось / Changes |
+| --- | --- |
+| 0.3.45 | **Изменено:** ярлык быстрее обновляется после ухода в фон. / Faster icon refresh on leaving the app. |
+| 0.3.44 | **Исправлено:** ярлык больше не меняется под открытым окном. / The icon no longer changes while the app window is visible. |
+| 0.3.43 | **Изменено:** название Samsung Phantom. **Исправлено:** обновление открытой диагностики после смены SIM/eSIM. / New Samsung Phantom identity and live SIM refresh in Diagnostics. |
+| 0.3.42 | **Добавлено:** монохромные значки операторов. **Исправлено:** индонезийский интерфейс. / Carrier icons and corrected Bahasa Indonesia UI. |
+| 0.3.41 | **Добавлено:** опциональная динамическая иконка. / Optional dynamic icon. |
+| 0.3.40 | **Изменено:** единое оформление Samsung Phantom. / Consistent Samsung Phantom branding. |
+| 0.3.39 | **Изменено:** короткое имя Phantom и обновлённое оформление. / Short Phantom label and updated presentation. |
+| 0.3.38 | **Изменено:** крупные виджеты лучше подстраиваются под размер. / Larger widgets adapt to available space. |
+| 0.3.37 | **Изменено:** палитра и более плавная анимация. / Updated color palette and animations. |
+| 0.3.36 | **Изменено:** четыре вкладки, компактная статистика и управление таймером. / Four tabs, compact statistics and timer controls. |
+| 0.3.35 | **Исправлено:** разделы диагностики сохраняют своё положение прокрутки. / Diagnostics sections keep their scroll positions. |
+| 0.3.34 | **Изменено:** явный выбор раздела диагностики. **Исправлено:** предыдущие результаты сохраняются при неудачном обновлении. / Clearer diagnostics navigation and retained results after failed refreshes. |
+| 0.3.33 | **Добавлено:** отдельные вкладки диагностики и статистики. / Dedicated Diagnostics and Statistics tabs. |
+| 0.3.32 | **Изменено:** правила использования тестовой версии; восстановление связи остаётся доступным. / Beta availability changes keep network restoration available. |
+| 0.3.30 | **Изменено:** понятнее статусы доступа и проверки сеанса. / Clearer access and session status. |
+| 0.3.29 | **Исправлено:** восстановление при возврате исходной SIM. / Better recovery when the original SIM returns. |
+| 0.3.28 | **Исправлено:** приложение лучше откликается на выдачу Root. / Better detection when Root access is granted. |
+| 0.3.27 | **Исправлено:** меньше ложных сообщений о потере доступа. / Fewer incorrect loss-of-access warnings. |
+| 0.3.26 | **Изменено:** более информативные данные о SIM и состоянии сети. / More informative SIM and network diagnostics. |
+| 0.3.25 | **Изменено:** диагностика показывает доступные данные, даже если некоторые поля недоступны. / Diagnostics displays available data even when some fields are unavailable. |
+| 0.3.24 | **Исправлено:** обнаружение доступа после холодного запуска. / Improved access detection on cold start. |
+| 0.3.23 | **Изменено:** состояние доступа обновляется при возвращении в приложение. / Access state refreshes when reopening the app. |
+| 0.3.22 | **Добавлено:** дополнительные сведения о голосовых сервисах сети. / More voice-service information in Diagnostics. |
+| 0.3.21 | **Добавлено:** локализованные ссылки в разделе «О приложении». **Исправлено:** восстановление при смене профиля SIM. / Localized About links and better recovery during SIM profile changes. |
+| 0.3.20 | **Изменено:** отображение статуса доступа и данных диагностики. / Improved access and diagnostic displays. |
+| 0.3.19 | **Исправлено:** запрос телефонных разрешений и определение SIM. / Fixed phone-permission and SIM detection flows. |
+| 0.3.18 | **Добавлено:** создание снимка восстановления на первом запуске. / Initial network recovery snapshot. |
+| 0.3.15 | **Добавлено:** SIM/eSIM в интерфейсе, виджеты и внешняя автоматизация. / SIM/eSIM display, widgets and automation. |
+| 0.3.10 | **Добавлено:** ранняя Samsung-адаптация, основной режим и восстановление связи. / Early Samsung adaptation, core mode and normal service restoration. |
 
 ## Этапы разработки / Development milestones
 

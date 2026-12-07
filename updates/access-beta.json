@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.sergecore.phantom.accessbeta",
+  "versionCode": 346,
+  "versionName": "0.3.46-access-beta.44",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.46/Samsung-Phantom-0.3.46-AccessBeta.apk",
+  "sha256": "8daff33a6cc145c31ae538c7e2d13f9a47c1a6041f877bb9784c3cbfbd1bfc57",
+  "sizeBytes": 2740757,
+  "changelogUrl": "https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46",
+  "releaseNotes": "Первая публичная Access Beta: диагностика обновляется после смены SIM, динамический ярлык меняется после выхода, обновления можно скачать из Phantom."
+}
