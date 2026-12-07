@@ -1,0 +1,26 @@
+name: Publish Access Beta
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: phantom-access-beta-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'SergeCore/SamsungPhantom' && github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Verify the staged APK and publish the version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/publish-access-beta.sh
