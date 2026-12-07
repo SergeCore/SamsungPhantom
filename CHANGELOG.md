@@ -1,5 +1,24 @@
 # Changelog / История версий
 
+## [0.3.47 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47)
+
+## Добавлено / Added
+- На главной видны процент загрузки и кнопка установки проверенного обновления. / Home shows update progress and offers installation after verification.
+
+## Изменено / Changed
+- Установка продолжится через стандартный экран Android после выдачи разрешения. / After permission is granted, Android opens its standard installer.
+
+## Исправлено / Fixed
+- Если загрузка прервалась или Android очистил временный APK, можно скачать его повторно. / Failed or cleared downloads can be retried.
+
+### Установка / Installation
+
+Перед установкой выключите Phantom и убедитесь, что связь восстановилась. Заканчивайте установку через стандартное окно Android. Помните, что Phantom может повлиять на обычные и экстренные звонки.
+
+Turn off Phantom and verify normal connectivity before installing. Confirm the installation in Android. Ordinary and emergency calling may be affected.
+
+Access Beta expires / Срок беты: 2026-12-21 16:30:45 UTC.
+
 ## [0.3.46 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46) — 7 декабря 2026
 
 Первый публичный выпуск / First public release.
