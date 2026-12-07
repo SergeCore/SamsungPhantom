@@ -75,9 +75,24 @@ if not heading.search(old):
     title, rest = old.split("\n", 1)
     body = Path(notes).read_text().strip()
     if body.startswith("# "): body = body.split("\n", 1)[1].strip()
+    body = re.sub(r"(?m)^(#{2,5})(?= )", r"#\1", body)
     path.write_text(title + "\n\n## [" + version + " Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v" + version + ")\n\n" + body + "\n" + rest)
+download_url = "https://github.com/SergeCore/SamsungPhantom/releases/tag/v" + version
+for readme, title, download, changes in (
+    ("README.md", "Download", "Download the signed APK", "What's changed"),
+    ("README.ru.md", "Скачать", "Скачать подписанный APK", "Что изменилось"),
+):
+    path = Path(readme)
+    text = path.read_text()
+    start, end = "<!-- access-beta-download:start -->", "<!-- access-beta-download:end -->"
+    pattern = re.escape(start) + r".*?" + re.escape(end)
+    block = f"{start}\n## {title} — {version} Access Beta\n\n[{download}]({download_url}) · [{changes}](CHANGELOG.md)\n{end}"
+    if len(re.findall(pattern, text, flags=re.DOTALL)) == 1:
+        path.write_text(re.sub(pattern, lambda _: block, text, count=1, flags=re.DOTALL))
+    else:
+        print(f"Skipped {readme}: one download marker block is required")
 PY
-git add -- updates/access-beta.json updates/access-beta.json.sig CHANGELOG.md
+git add -- updates/access-beta.json updates/access-beta.json.sig CHANGELOG.md README.md README.ru.md
 if ! git diff --cached --quiet; then
   git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update Access Beta feed for $tag"
   git push origin HEAD:main

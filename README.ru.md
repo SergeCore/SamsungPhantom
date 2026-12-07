@@ -8,7 +8,7 @@
 
 *by Serge · SergeCore*
 
-`Samsung / One UI` · `Root или Shizuku` · `Access Beta 0.3.46` · `16 языков`
+`Samsung / One UI` · `Root или Shizuku` · `Access Beta` · `16 языков`
 
 [English](README.md) · [Скачать / Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [История версий](CHANGELOG.md) · [Руководство](docs/USER-GUIDE.md) · [Поддержка](https://github.com/SergeCore/SamsungPhantom/issues)
 
@@ -71,11 +71,13 @@
 
 После выключения Phantom возвращает исходные сетевые настройки. В «Диагностике» можно проверить, что видит устройство по каждой SIM: доступность сети, данные и голосовые сервисы. Если значение неизвестно, это не означает, что функция выключена.
 
-## Скачать — 0.3.46 Access Beta
+<!-- access-beta-download:start -->
+## Скачать — 0.3.47 Access Beta
 
-[Скачать подписанный APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46) · [Что изменилось](CHANGELOG.md)
+[Скачать подписанный APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47) · [Что изменилось](CHANGELOG.md)
+<!-- access-beta-download:end -->
 
-Это первый публичный предварительный выпуск. Срок беты и контрольная сумма указаны на странице релиза. Phantom сообщает о новой бете при открытии; скачивание запускается по кнопке, установку подтверждает пользователь.
+Это публичный предварительный выпуск. Срок беты и контрольная сумма указаны на странице релиза. Phantom сообщает о новой бете при открытии; скачивание запускается по кнопке, установку подтверждает пользователь.
 
 ## Совместимость
 

@@ -1,14 +1,14 @@
 # Changelog / История версий
 
-## [0.3.47 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47)
+## [0.3.47 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47) — 7 декабря 2026
 
-## Добавлено / Added
+### Добавлено / Added
 - На главной видны процент загрузки и кнопка установки проверенного обновления. / Home shows update progress and offers installation after verification.
 
-## Изменено / Changed
+### Изменено / Changed
 - Установка продолжится через стандартный экран Android после выдачи разрешения. / After permission is granted, Android opens its standard installer.
 
-## Исправлено / Fixed
+### Исправлено / Fixed
 - Если загрузка прервалась или Android очистил временный APK, можно скачать его повторно. / Failed or cleared downloads can be retried.
 
 ### Установка / Installation
