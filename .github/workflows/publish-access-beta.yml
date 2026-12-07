@@ -3,6 +3,12 @@ name: Publish Access Beta
 on:
   push:
     tags: ['v*.*.*']
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Reviewed Access Beta tag (e.g. v0.3.47)
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -13,7 +19,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.repository == 'SergeCore/SamsungPhantom' && github.ref_type == 'tag'
+    if: github.repository == 'SergeCore/SamsungPhantom' && (github.ref_type == 'tag' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -23,4 +29,5 @@ jobs:
       - name: Verify the staged APK and publish the version
         env:
           GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag || github.ref_name }}
         run: bash .github/scripts/publish-access-beta.sh

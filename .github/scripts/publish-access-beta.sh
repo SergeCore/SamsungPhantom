@@ -1,6 +1,6 @@
 set -euo pipefail
 
-tag=${GITHUB_REF_NAME:?}
+tag=${RELEASE_TAG:-${GITHUB_REF_NAME:?}}
 repo=${GITHUB_REPOSITORY:?}
 [[ "$repo" = SergeCore/SamsungPhantom && "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
 version=${tag#v}
@@ -33,6 +33,19 @@ done
 aid=$(jq -er --arg n "$apk" '.assets[] | select(.name==$n) | .id | select(type=="number")' <<<"$release")
 gh api -H 'Accept: application/octet-stream' "repos/$repo/releases/assets/$aid" > "$scratch/private.apk"
 python3 "$scratch/validate.py" "${verify_args[@]}" --apk "$scratch/private.apk"
+
+if [[ "${GITHUB_EVENT_NAME:-push}" == workflow_dispatch ]]; then
+  [[ "${GITHUB_REF:?}" == refs/heads/main ]]
+  target=$(git rev-parse HEAD)
+  git fetch --no-tags origin refs/heads/main:refs/remotes/origin/main
+  test "$target" = "$(git rev-parse refs/remotes/origin/main)"
+  if ! git ls-remote --exit-code origin "refs/tags/$tag" >/dev/null; then
+    gh api -X POST "repos/$repo/git/refs" -f ref="refs/tags/$tag" -f sha="$target" --jq '.ref'
+  else
+    git fetch --no-tags origin "refs/tags/$tag:refs/tags/$tag"
+    test "$target" = "$(git rev-list -n 1 "refs/tags/$tag")"
+  fi
+fi
 
 if jq -e '.draft' <<<"$release" >/dev/null; then
   jq -n --arg name "Samsung Phantom $version Access Beta" --rawfile body "$notes" \
