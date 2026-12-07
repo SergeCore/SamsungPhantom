@@ -72,9 +72,9 @@ Off by default. Enable it in **Settings → Appearance** if you want it. The ico
 When you turn Phantom off, it restores the original network settings. Diagnostics shows what the device can observe for each SIM, including connectivity, mobile data and voice services. An unknown value does not mean the feature is disabled.
 
 <!-- access-beta-download:start -->
-## Download — 0.3.47 Access Beta
+## Download — 0.3.48 Access Beta
 
-[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47) · [What's changed](CHANGELOG.md)
+[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.48) · [What's changed](CHANGELOG.md)
 <!-- access-beta-download:end -->
 
 This is a public pre-release. The release page lists beta expiry and checksum. Phantom checks for a newer beta when opened; downloads require a tap and installation requires confirmation.

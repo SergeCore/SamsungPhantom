@@ -1,5 +1,16 @@
 # Changelog / История версий
 
+## [0.3.48 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.48)
+
+### Добавлено / Added
+- Кнопка «Скачать и установить» показывает ход скачивания и после проверки открывает установщик. / Download and install now opens Android’s installer after verification.
+
+### Изменено / Changed
+- Android по-прежнему просит подтвердить установку. / Android still asks you to confirm installation.
+
+### Исправлено / Fixed
+- Если вы вышли из Phantom, установщик не откроется сам. / The installer does not open on its own after you leave Phantom.
+
 ## [0.3.47 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47) — 7 декабря 2026
 
 ### Добавлено / Added
