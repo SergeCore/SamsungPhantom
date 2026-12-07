@@ -13,7 +13,7 @@ labels: ''
 
 **Root or Shizuku / Способ доступа:**
 
-**GhostMode state / Состояние режима:**
+**Phantom state / Состояние режима:**
 
 **Steps / Шаги воспроизведения:**
 

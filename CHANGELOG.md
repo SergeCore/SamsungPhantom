@@ -2,7 +2,16 @@
 
 All notable changes are documented here. Versions below are development candidates, not claims of published APKs. Dates are recorded development dates (UTC). / Здесь перечислены существенные изменения. Версии ниже — кандидаты разработки, а не утверждение о публикации APK. Даты фактические (UTC).
 
-## [Unreleased] — 0.3.22 candidate · 2026-12-06
+## [Unreleased] — 0.3.39 Access Beta candidate · 2026-12-07
+
+- Phantom — Samsung Edition: short app label Phantom, separate by Serge credit. / Новый бренд и короткое название приложения Phantom.
+- Crimson & Cyan themes, detailed vector artwork and continuous radar motion. / Фирменные темы, векторная графика и плавная анимация радара.
+- Responsive widgets, updated system icons and notifications. / Адаптивные виджеты, обновлённые иконки и уведомления.
+- Independent diagnostics panels, compact statistics, timers and existing recovery protections. / Раздельные панели диагностики, компактная статистика, таймеры и сохранённые механизмы восстановления.
+- 14-day Access Beta validity; existing package and signer unchanged in source configuration. / 14-дневный срок тестовой версии; конфигурация пакета и подписи сохранена.
+- Final APK, signer, checksum and device acceptance for this candidate are pending. / Итоговый APK, сертификат, хеш и аппаратная проверка пока не подтверждены.
+
+## [Development candidate] — 0.3.22 candidate · 2026-12-06
 
 ### Changed / Изменено
 - Verified IMS registration technology used for voice availability evidence. / Уточнено определение технологии регистрации IMS для диагностики голосовой связи.

@@ -23,4 +23,4 @@ Development evidence includes HSPA+ to LTE activation and validated cellular int
 Pending: exact restored modem state, incoming/outgoing calls and SMS, SIM switch/reboot, timer OFF, Root/Shizuku revocation and same-certificate upgrade. No claim of comprehensive device certification.
 Ожидается: проверка точного восстановления модема, звонков и SMS, смены SIM/перезагрузки, отключения по таймеру, потери прав и обновления с тем же сертификатом.
 
-The next signed candidate may be assembled without running the regression suite. Its release notes must explicitly disclose skipped tests. / Следующий подписанный кандидат может быть собран без запуска регрессий; пропуск тестов должен быть указан в его описании.
+Before publishing the first Access Beta, verify the final signed APK, regressions and physical Samsung acceptance. Report actual results and remaining limitations. / Перед первой публикацией Access Beta проверить итоговый подписанный APK, регрессии и работу на Samsung. Указать фактические результаты и оставшиеся ограничения.

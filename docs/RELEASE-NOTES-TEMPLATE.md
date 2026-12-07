@@ -1,4 +1,4 @@
-# Samsung GhostMode vX.Y.Z — Beta
+# Phantom — Samsung Edition vX.Y.Z — Access Beta
 
 > Template only. Replace every field with verified release evidence. Do not publish a placeholder. / Шаблон: заполнить проверенными данными перед публикацией.
 
@@ -10,7 +10,7 @@
 ## Fixed / Исправлено
 
 ## Installation / Установка
-Download the signed APK below. Check its checksum and signer; turn GhostMode OFF and confirm recovery before updating. / Скачайте подписанный APK, проверьте хеш и подпись; перед обновлением выключите режим и проверьте восстановление.
+Download the signed APK below. Check its checksum and signer; turn Phantom OFF and confirm recovery before updating. / Скачайте подписанный APK, проверьте хеш и подпись; перед обновлением выключите режим и проверьте восстановление.
 
 ## Compatibility / Совместимость
 Record tested device, Android/One UI, operator and Root/Shizuku backend. / Укажите проверенное устройство, прошивку, оператора и способ доступа.
@@ -23,7 +23,7 @@ Record tested device, Android/One UI, operator and Root/Shizuku backend. / Ук�
 - Hardware: actual observations and remaining limitations
 
 ## Assets / Файлы
-- `SamsungGhostMode-vX.Y.Z.apk`
+- `Phantom-vX.Y.Z-access-beta.apk`
 - `SHA256SUMS.txt`
 - License and notice files
 

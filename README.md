@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Samsung GhostMode by SergeCore" width="100%" />
+<img src="assets/banner.svg" alt="Phantom — Samsung Edition by Serge" width="100%" />
 
-# Samsung GhostMode
+# Phantom — Samsung Edition
 
 **Stay online. Control your availability.**
+
+*by Serge · SergeCore*
 
 `Samsung Galaxy` · `One UI` · `Root / Shizuku` · `Beta`
 
@@ -16,17 +18,17 @@
 
 ---
 
-## What is GhostMode?
+## What is Phantom?
 
 Sometimes you want a break from phone calls, not from the internet. Keep using navigation, messaging, browsing, music and work services without ordinary cellular calls constantly interrupting you.
 
-**Samsung GhostMode** is an independent Android utility designed specifically for Samsung Galaxy devices running One UI. It aims to temporarily restrict ordinary cellular voice calls while retaining mobile internet where the firmware, modem and carrier allow it.
+**Phantom — Samsung Edition** is an independent Android utility designed specifically for Samsung Galaxy devices running One UI. It aims to temporarily restrict ordinary cellular voice calls while retaining mobile internet where the firmware, modem and carrier allow it.
 
-Unlike simply silencing notifications, GhostMode manages supported telephony settings using authorized Root or Shizuku access. It is not a VPN, caller ID spoofing tool or contact-specific call filter.
+Unlike simply silencing notifications, Phantom manages supported telephony settings using authorized Root or Shizuku access. It is not a VPN, caller ID spoofing tool or contact-specific call filter.
 
-> **Status: beta candidate.** No approved public APK is available yet. Call restriction and data availability depend on the device and network configuration.
+> **Status: Access Beta 0.3.39 candidate.** No approved public APK is available yet. Call restriction and data availability depend on the device and network configuration.
 
-## Why use GhostMode?
+## Why use Phantom?
 
 | Scenario | Intended benefit |
 | --- | --- |
@@ -38,14 +40,14 @@ Unlike simply silencing notifications, GhostMode manages supported telephony set
 
 ## How does it differ from standard phone modes?
 
-| Capability | Do Not Disturb | Airplane mode | GhostMode |
+| Capability | Do Not Disturb | Airplane mode | Phantom |
 | --- | --- | --- | --- |
 | Ordinary cellular calls | Usually still arrive; alerts are silenced | Cellular service disabled | Intended to make calls unavailable |
 | Mobile internet | Retained | Disabled | Intended to remain available |
 | Telephony configuration | No | Radio disabled | Managed configuration |
 | Original settings snapshots | Not needed | Not needed | Master and session snapshots |
 
-GhostMode does not automatically block internet calls in Telegram, WhatsApp or other VoIP apps. SMS and RCS behavior may vary. Outgoing and emergency calls may also be affected.
+Phantom does not automatically block internet calls in Telegram, WhatsApp or other VoIP apps. SMS and RCS behavior may vary. Outgoing and emergency calls may also be affected.
 
 ## Features
 
@@ -66,7 +68,7 @@ A central goal is not merely to change settings, but to restore them in a contro
 | Component | Purpose |
 | --- | --- |
 | Master Snapshot | Original device configuration protected against ordinary overwrite |
-| Session Snapshot | Configuration before a specific GhostMode activation |
+| Session Snapshot | Configuration before a specific Phantom activation |
 | Recovery Journal | Tracks changes and pending recovery state |
 | Emergency Recovery | Independent recovery path with compatibility checks |
 | SIM / Firmware Guard | Checks SIM and firmware compatibility before restoring |
@@ -75,7 +77,7 @@ If the original SIM is unavailable, privileges are lost or the state cannot be v
 
 ### Advanced diagnostics
 
-GhostMode is designed to expose available per-SIM network observations.
+Phantom is designed to expose available per-SIM network observations.
 
 | Area | Observations |
 | --- | --- |
@@ -89,7 +91,11 @@ GhostMode is designed to expose available per-SIM network observations.
 A permission denial is not treated as proof that a feature is disabled. Unverifiable readings remain unknown.
 
 ### Interface
-Light and dark themes, compact SIM controls, system or manual language selection. Sixteen locale resource sets are prepared; translation and physical layout validation remain ongoing.
+Crimson & Cyan light and dark themes, animated Phantom, responsive home widgets, compact SIM controls, system or manual language selection. Sixteen locale resource sets are prepared; translation and physical layout validation remain ongoing.
+
+## Access Beta
+
+Access Beta is a time-limited test channel (14 days from the embedded build time). It is not a stable release. Turn Phantom off and confirm normal service before updating. See the verified release notes for exact compatibility and limitations.
 
 ## Getting started
 
@@ -97,7 +103,7 @@ Light and dark themes, compact SIM controls, system or manual language selection
 2. Verify its checksum and signing certificate.
 3. Authorize Root or Shizuku normally and confirm recovery readiness.
 4. Select a SIM and activate. Test calls, SMS and cellular data with Wi-Fi off independently.
-5. Turn GhostMode off and verify normal service returns.
+5. Turn Phantom off and verify normal service returns.
 
 [Detailed user guide](docs/USER-GUIDE.md)
 
@@ -111,7 +117,7 @@ Light and dark themes, compact SIM controls, system or manual language selection
 | Other Galaxy models | Not comprehensively validated |
 | Carriers and firmware | Behavior depends on network and software versions |
 
-**Important:** do not rely on GhostMode when emergency calling or guaranteed availability is required. Keep a separate working line. Do not change SIM profiles, update or uninstall the app while GhostMode is active or recovery is pending.
+**Important:** do not rely on Phantom when emergency calling or guaranteed availability is required. Keep a separate working line. Do not change SIM profiles, update or uninstall the app while Phantom is active or recovery is pending.
 
 ## Engineering and quality
 
@@ -137,7 +143,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/SergeCore/Samsun
 
 <div align="center">
 
-**Samsung GhostMode by [SergeCore](https://github.com/SergeCore)**
+**Phantom — Samsung Edition by [SergeCore](https://github.com/SergeCore)**
 
 Independent modified derivative of the original [GhostMode by Foxlape](https://github.com/Foxlape/GhostMode).
 
