@@ -61,6 +61,25 @@
 | Статистика | Отдельная вкладка, история сеансов и компактная сводка на главном экране |
 | Интерфейс | Crimson & Cyan, светлая и тёмная темы, анимированный радар Phantom, ресурсы 16 языков |
 
+### Скриншоты
+
+Реальные снимки интерфейса с устройства разработчика, а не визуальные макеты. Нажмите на изображение для просмотра в полном размере.
+
+<p align="center">
+<a href="assets/screenshots/phantom-off.webp"><img src="assets/screenshots/phantom-off.webp" width="205" alt="Режим выключен" /></a>
+<a href="assets/screenshots/phantom-activating.webp"><img src="assets/screenshots/phantom-activating.webp" width="205" alt="Активация" /></a>
+<a href="assets/screenshots/phantom-active-timer.webp"><img src="assets/screenshots/phantom-active-timer.webp" width="205" alt="Активный режим и таймер" /></a>
+</p>
+<p align="center">Режим выключен · Активация · Активный режим и таймер</p>
+
+<p align="center">
+<a href="assets/screenshots/phantom-statistics.webp"><img src="assets/screenshots/phantom-statistics.webp" width="205" alt="Статистика" /></a>
+<a href="assets/screenshots/phantom-diagnostics.webp"><img src="assets/screenshots/phantom-diagnostics.webp" width="205" alt="Диагностика сети" /></a>
+</p>
+<p align="center">Статистика · Диагностика сети</p>
+
+Скриншоты демонстрируют интерфейс, но сами по себе не подтверждают точную версию APK, работу модема или приёмку миграции ярлыков.
+
 ### Новое в 0.3.41 — динамическая иконка
 
 Phantom может менять внешний вид иконки в зависимости от подтверждённого состояния: сон, активен, восстановление и ошибка. Настройка находится в разделе **Настройки → Оформление** и по умолчанию выключена. Во время переходов сохраняется последняя устойчивая иконка: непрерывной анимации на рабочем столе нет. Изменения происходят по событиям, в том числе по таймеру, без постоянного опроса и дополнительных разрешений.

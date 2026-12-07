@@ -61,6 +61,25 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 | Statistics | Separate statistics screen, session summaries and compact home-screen overview |
 | Interface | Crimson & Cyan design, light/dark themes, Phantom radar animation, 16 language resource sets |
 
+### Screenshots
+
+Actual interface captures supplied from the developer's device, not rendered mockups. Click an image for full size.
+
+<p align="center">
+<a href="assets/screenshots/phantom-off.webp"><img src="assets/screenshots/phantom-off.webp" width="205" alt="Mode off" /></a>
+<a href="assets/screenshots/phantom-activating.webp"><img src="assets/screenshots/phantom-activating.webp" width="205" alt="Activating" /></a>
+<a href="assets/screenshots/phantom-active-timer.webp"><img src="assets/screenshots/phantom-active-timer.webp" width="205" alt="Active mode and timer" /></a>
+</p>
+<p align="center">Mode off · Activating · Active mode and timer</p>
+
+<p align="center">
+<a href="assets/screenshots/phantom-statistics.webp"><img src="assets/screenshots/phantom-statistics.webp" width="205" alt="Statistics" /></a>
+<a href="assets/screenshots/phantom-diagnostics.webp"><img src="assets/screenshots/phantom-diagnostics.webp" width="205" alt="Network diagnostics" /></a>
+</p>
+<p align="center">Statistics · Network diagnostics</p>
+
+Screenshots illustrate the interface; they do not establish the exact APK version, modem behavior or launcher migration acceptance.
+
 ### New in 0.3.41 — dynamic app icon
 
 Phantom can change the launcher artwork based on confirmed mode state: sleeping, active, recovery and error. The optional switch is in **Settings → Appearance**, disabled by default. Busy transitions retain the last stable icon; the launcher icon is not continuously animated. Changes are event-driven, including timer-driven state changes, without periodic polling or extra permissions.
