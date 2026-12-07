@@ -1,4 +1,4 @@
-# Privacy / Конфиденциальность
+# Samsung Phantom — Privacy / Конфиденциальность
 
 Pre-release disclosure, not a finalized audited production policy. / Предварительное описание, не окончательная проверенная политика.
 

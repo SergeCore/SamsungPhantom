@@ -13,6 +13,10 @@ labels: ''
 
 **Root or Shizuku / Способ доступа:**
 
+**Dynamic app icon enabled? / Динамическая иконка включена?**
+
+**Fresh install or upgrade (previous version)? / Чистая установка или обновление (предыдущая версия)?**
+
 **Phantom state / Состояние режима:**
 
 **Steps / Шаги воспроизведения:**
