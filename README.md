@@ -63,7 +63,7 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 
 ### Screenshots
 
-Actual interface captures supplied from the developer's device, not rendered mockups. Click an image for full size.
+Explore the Phantom interface. Click an image for full size.
 
 <p align="center">
 <a href="assets/screenshots/phantom-off.webp"><img src="assets/screenshots/phantom-off.webp" width="205" alt="Mode off" /></a>
