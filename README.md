@@ -23,7 +23,7 @@
 | Candidate | **0.3.42-access-beta.40** (342) |
 | Channel | Access Beta · pre-release |
 | Build | Verified signed APK, minified with R8 |
-| Automated checks | 541 Android/JVM including screenshots; 24 Python; lint: 0 errors (140 warnings) |
+| Automated checks | 541 Android/JVM including screenshots; 24 Python; lint: 0 errors (144 warnings) |
 | Samsung device acceptance | Final checklist not yet completed |
 | Download | Private test build delivered; **no approved public APK yet** |
 | Planned public tag | `v0.3.42` — pending approval and publication |

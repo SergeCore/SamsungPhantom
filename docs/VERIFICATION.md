@@ -6,7 +6,7 @@ Updated 2026-12-07. Build operator reports are distinguished from physical-devic
 
 | Candidate | Android/JVM (including screenshots) | Python | Lint | Build |
 | --- | ---: | ---: | --- | --- |
-| 0.3.42 / 342 | 541 passed | 24 passed | 0 errors, 140 warnings | Signed Access Beta .40, R8, APK v2 |
+| 0.3.42 / 342 | 541 passed | 24 passed | 0 errors, 144 warnings | Signed Access Beta .40, R8, APK v2 |
 | 0.3.41 / 341 | 388 passed | 24 passed | 0 errors, 153 warnings | Signed Access Beta .39, R8, APK v2 |
 | 0.3.40 / 340 | 378 passed | 24 passed | 0 errors, 148 warnings | Signed Access Beta .38, R8 |
 | 0.3.37 / 337 | 375 passed | 24 passed | 0 errors, 145 warnings | Signed Access Beta .35, R8, APK v2 |

@@ -20,7 +20,7 @@
 ## Readiness checklist / Готовность
 
 - [x] Signed APK, package/version, hash, certificate, expiry, and license assets verified.
-- [x] 541 Android/JVM, 24 Python, screenshots, lint 0 errors (140 warnings).
+- [x] 541 Android/JVM, 24 Python, screenshots, lint 0 errors (144 warnings).
 - [x] Bilingual storefront and notes, with 0.3.41 and 0.3.40 retained as internal fallbacks.
 - [ ] Physical Samsung acceptance: cold-launch language, calls/SMS/data, OFF and recovery, timers, SIM/eSIM, diagnostics, launcher migration, widgets and upgrade.
 - [ ] Review distribution history and assets for confidential data, third-party notices and distribution rights before any public release.
