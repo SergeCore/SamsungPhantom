@@ -10,7 +10,7 @@
 
 `Samsung / One UI` · `Root или Shizuku` · `Access Beta 0.3.41` · `16 языков`
 
-[English](README.md) · [Скачать / Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [История версий](CHANGELOG.md) · [Руководство](docs/USER-GUIDE.md) · [Поддержка](https://github.com/SergeCore/SamsungGhostMode/issues)
+[English](README.md) · [Скачать / Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [История версий](CHANGELOG.md) · [Руководство](docs/USER-GUIDE.md) · [Поддержка](https://github.com/SergeCore/SamsungPhantom/issues)
 
 </div>
 
@@ -29,7 +29,7 @@
 | Планируемый тег | `v0.3.41` — после приёмки и публикации |
 | Предыдущая внутренняя сборка | 0.3.40 — подписанная резервная версия со статической иконкой |
 
-[Статусы выпуска и теги](docs/RELEASE-STATUS.md) · [Подготовленные примечания к выпуску](docs/releases/0.3.41-access-beta.39.md) · [Результаты проверок](docs/VERIFICATION.md) · [Теги](https://github.com/SergeCore/SamsungGhostMode/tags)
+[Статусы выпуска и теги](docs/RELEASE-STATUS.md) · [Подготовленные примечания к выпуску](docs/releases/0.3.41-access-beta.39.md) · [Результаты проверок](docs/VERIFICATION.md) · [Теги](https://github.com/SergeCore/SamsungPhantom/tags)
 
 > Access Beta действует 14 дней с момента сборки, а не установки. Для текущего кандидата указано время сборки 7 декабря 2026, 11:42:33 UTC; расчётное окончание срока — 21 декабря 2026, 11:42:33 UTC. По истечении срока или при недостоверном времени активация может быть ограничена. Ручное выключение и восстановление остаются доступны с соблюдением существующих проверок прав и безопасности.
 
@@ -107,7 +107,7 @@ One UI может кэшировать, обновлять или перемещ
 
 ## Установка и безопасное использование
 
-1. Получите одобренный подписанный APK в [Releases](https://github.com/SergeCore/SamsungGhostMode/releases) после публикации, проверьте контрольную сумму и сертификат.
+1. Получите одобренный подписанный APK в [Releases](https://github.com/SergeCore/SamsungPhantom/releases) после публикации, проверьте контрольную сумму и сертификат.
 2. На собственном совместимом Samsung проверьте обычные звонки, SMS и интернет, предусмотрите резервный канал связи.
 3. Предоставьте Root или Shizuku штатным способом. Убедитесь в готовности доступа и восстановления.
 4. Выберите SIM, включите режим, отдельно проверьте мобильный интернет без Wi-Fi, звонки и SMS.
@@ -133,7 +133,7 @@ Kotlin · Jetpack Compose · Android
 
 ## Поддержка проекта
 
-[Сообщить об ошибке](https://github.com/SergeCore/SamsungGhostMode/issues): укажите версию, модель, Android/One UI, оператора, Root/Shizuku, шаги воспроизведения и состояние восстановления. Обезличивайте отчёты, не публикуйте номера телефонов, идентификаторы абонента и секреты.
+[Сообщить об ошибке](https://github.com/SergeCore/SamsungPhantom/issues): укажите версию, модель, Android/One UI, оператора, Root/Shizuku, шаги воспроизведения и состояние восстановления. Обезличивайте отчёты, не публикуйте номера телефонов, идентификаторы абонента и секреты.
 
 ---
 

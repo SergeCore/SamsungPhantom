@@ -10,7 +10,7 @@
 
 `Samsung / One UI` · `Root or Shizuku` · `Access Beta 0.3.41` · `16 languages`
 
-[Русский](README.ru.md) · [Releases](https://github.com/SergeCore/SamsungGhostMode/releases) · [Version history](CHANGELOG.md) · [Guide](docs/USER-GUIDE.md) · [Support](https://github.com/SergeCore/SamsungGhostMode/issues)
+[Русский](README.ru.md) · [Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [Version history](CHANGELOG.md) · [Guide](docs/USER-GUIDE.md) · [Support](https://github.com/SergeCore/SamsungPhantom/issues)
 
 </div>
 
@@ -29,7 +29,7 @@
 | Planned public tag | `v0.3.41` — pending approval and publication |
 | Previous internal build | 0.3.40 — signed static-icon fallback |
 
-[Release status & tag policy](docs/RELEASE-STATUS.md) · [Prepared release notes](docs/releases/0.3.41-access-beta.39.md) · [Verification](docs/VERIFICATION.md) · [Tags](https://github.com/SergeCore/SamsungGhostMode/tags)
+[Release status & tag policy](docs/RELEASE-STATUS.md) · [Prepared release notes](docs/releases/0.3.41-access-beta.39.md) · [Verification](docs/VERIFICATION.md) · [Tags](https://github.com/SergeCore/SamsungPhantom/tags)
 
 > Access Beta is time-limited to 14 days from its embedded build time, not from installation. The reported candidate was built on 7 December 2026 at 11:42:33 UTC; nominal expiry is 21 December 2026 at 11:42:33 UTC. An expired or invalid-clock beta can restrict activation. Manual OFF and recovery remain available through their existing access and safety checks.
 
@@ -107,7 +107,7 @@ Language resources: English, Russian, Belarusian, Ukrainian, Polish, German, Fre
 
 ## Installation and safe use
 
-1. Obtain the approved signed APK from [Releases](https://github.com/SergeCore/SamsungGhostMode/releases) when published; verify the checksum and certificate.
+1. Obtain the approved signed APK from [Releases](https://github.com/SergeCore/SamsungPhantom/releases) when published; verify the checksum and certificate.
 2. On your own compatible Samsung device, confirm normal calls, SMS and data; keep a separate working line.
 3. Authorize Root or Shizuku through the normal permission flow. Confirm access and recovery readiness.
 4. Choose the SIM, activate, and independently test mobile data with Wi-Fi off, calls and SMS.
@@ -133,7 +133,7 @@ These are reported test executions for the indicated candidates, not certificati
 
 ## Support and feedback
 
-[Report an issue](https://github.com/SergeCore/SamsungGhostMode/issues) with the app version, device model, Android/One UI, carrier, Root/Shizuku, reproduction steps and recovery status. Redact subscriber identifiers, phone numbers, logs and other sensitive data.
+[Report an issue](https://github.com/SergeCore/SamsungPhantom/issues) with the app version, device model, Android/One UI, carrier, Root/Shizuku, reproduction steps and recovery status. Redact subscriber identifiers, phone numbers, logs and other sensitive data.
 
 ---
 
