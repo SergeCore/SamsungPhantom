@@ -1,5 +1,17 @@
 # Changelog / История версий
 
+## [0.3.52 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52)
+
+### Добавлено / Added
+- Своё время автовыключения в часах и минутах. Быстрые плитки можно добавлять, редактировать и удалять. / Set a custom auto-off duration and edit your quick timer presets.
+
+### Изменено / Changed
+- Карточка автовыключения раскрывается по нажатию. Запущенный таймер показывает время до выключения, не занимая весь экран. / The auto-off card expands when tapped and collapses to a countdown after starting.
+- В Android приложение теперь называется Samsung Phantom. / Android now displays the app as Samsung Phantom.
+
+### Исправлено / Fixed
+- Статусное уведомление показывает обратный отсчёт при активном таймере. / The status notification counts down while a timer is active.
+
 ## [0.3.48 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.48)
 
 ### Добавлено / Added
