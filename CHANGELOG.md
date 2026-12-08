@@ -59,7 +59,7 @@ Access Beta expires / Срок беты: 2026-12-21 16:30:45 UTC.
 | 0.3.45 | **Изменено:** ярлык быстрее обновляется после ухода в фон. / Faster icon refresh on leaving the app. |
 | 0.3.44 | **Исправлено:** ярлык больше не меняется под открытым окном. / The icon no longer changes while the app window is visible. |
 | 0.3.43 | **Изменено:** название Samsung Phantom. **Исправлено:** обновление открытой диагностики после смены SIM/eSIM. / New Samsung Phantom identity and live SIM refresh in Diagnostics. |
-| 0.3.42 | **Добавлено:** монохромные значки операторов. **Исправлено:** индонезийский интерфейс. / Carrier icons and corrected Bahasa Indonesia UI. |
+| 0.3.42 | **Добавлено:** 44 монохромных значка для 63 кодов операторов в 19 странах. Значок выбирается по домашнему оператору SIM даже в роуминге; если код неизвестен, отображается общий значок. **Исправлено:** при выборе индонезийского языка интерфейс больше не переключается на английский. / **Added:** 44 monochrome icons covering 63 carrier codes across 19 countries. The SIM’s home carrier determines the icon even when roaming; unknown codes show a generic icon. **Fixed:** selecting Bahasa Indonesia no longer switches the interface to English. |
 | 0.3.41 | **Добавлено:** опциональная динамическая иконка. / Optional dynamic icon. |
 | 0.3.40 | **Изменено:** единое оформление Samsung Phantom. / Consistent Samsung Phantom branding. |
 | 0.3.39 | **Изменено:** короткое имя Phantom и обновлённое оформление. / Short Phantom label and updated presentation. |
