@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.sergecore.phantom.accessbeta",
+  "versionCode": 352,
+  "versionName": "0.3.52-access-beta.50",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.52/Samsung-Phantom-0.3.52-AccessBeta.apk",
+  "sha256": "f0063c2780c861869ac225efd20a25205d76e71539fe4ac99cb6f5117c7fc528",
+  "sizeBytes": 2875793,
+  "changelogUrl": "https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52",
+  "releaseNotes": "Кнопка «Скачать и установить» показывает прогресс и открывает установщик Android после проверки файла."
+}
