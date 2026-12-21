@@ -1,5 +1,24 @@
 # Changelog / История версий
 
+## [0.3.67 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67)
+
+### Добавлено / Added
+- Предупреждение при смене SIM или eSIM: мобильная связь может восстановиться, пока Phantom проверяет защиту. / Switching SIM or eSIM now shows a warning that cellular service may return while Phantom rechecks protection.
+
+### Изменено / Changed
+- Статусное уведомление не должно показывать активную защиту, пока состояние не подтверждено повторной проверкой. Доступность Wi-Fi показывается отдельно. / Phantom reports protection as active only after a fresh check; Wi-Fi status is reported separately.
+- «Статистика», «Настройки», «Диагностика» и другие служебные экраны получили компактные заголовки, которые остаются на месте при прокрутке. «Аварийное восстановление» снова сразу под заголовком главного экрана. / Utility screens now have compact, fixed headers. Emergency recovery is back just below the Home header.
+
+### Исправлено / Fixed
+- Уже подтверждённое выключение может продолжиться автоматически, когда возвращается исходная совместимая SIM. Если настройки нельзя безопасно восстановить, Phantom объясняет, что делать дальше. / An already confirmed turn-off can resume when the original compatible SIM returns. If a safe restore is not possible, Phantom explains the next step.
+
+### Установка / Installation
+Выключите Phantom и убедитесь, что обычная связь восстановилась. Установите APK поверх текущей публичной Access Beta, не удаляя приложение. Android попросит подтвердить установку. Смена SIM и поведение звонков, включая экстренные, зависят от устройства, прошивки и оператора.
+
+Turn off Phantom and verify normal connectivity before installing over the existing public Access Beta; do not uninstall it first. Android will ask you to confirm installation. SIM switching and calling behavior, including emergency calling, depend on the device, firmware, and carrier.
+
+Срок действия этой Access Beta / This Access Beta expires: **2027-01-04 16:26 UTC**.
+
 ## [0.3.52 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52)
 
 ### Добавлено / Added
