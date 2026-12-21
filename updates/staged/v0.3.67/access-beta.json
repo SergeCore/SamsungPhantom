@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.sergecore.phantom.accessbeta",
+  "versionCode": 367,
+  "versionName": "0.3.67-access-beta.72",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.67/Samsung-Phantom-0.3.67-AccessBeta.apk",
+  "sha256": "b998f637b05e28eea300a310b91f41d43a002b8bd2ba0d6ec8c2624027d019c9",
+  "sizeBytes": 3109277,
+  "changelogUrl": "https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67",
+  "releaseNotes": "Предупреждения при смене SIM/eSIM, более надёжное восстановление связи и компактные заголовки экранов."
+}
