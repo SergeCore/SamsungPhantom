@@ -6,4 +6,4 @@ Install only approved signed builds and verify the release checksum and signer. 
 
 Beta builds are not certified for emergency calling or guaranteed recovery. / Бета не сертифицирована для экстренной связи или гарантированного восстановления.
 
-See the [current candidate verification and checksum information](docs/RELEASE-STATUS.md). A reported checksum is not proof of an independently downloaded artifact.
+See the [current public release and checksum information](docs/RELEASE-STATUS.md). A reported checksum is not proof of an independently downloaded artifact.

@@ -74,7 +74,7 @@
 <!-- access-beta-download:start -->
 ## Скачать — 0.3.67 Access Beta
 
-[Скачать подписанный APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67) · [Что изменилось](CHANGELOG.md)
+[Скачать подписанный APK](https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.67/Samsung-Phantom-0.3.67-AccessBeta.apk) · [Что изменилось](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67)
 <!-- access-beta-download:end -->
 
 Это публичный предварительный выпуск. Срок беты и контрольная сумма указаны на странице релиза. Phantom сообщает о новой бете при открытии; скачивание запускается по кнопке, установку подтверждает пользователь.

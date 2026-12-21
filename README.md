@@ -74,7 +74,7 @@ When you turn Phantom off, it restores the original network settings. Diagnostic
 <!-- access-beta-download:start -->
 ## Download — 0.3.67 Access Beta
 
-[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67) · [What's changed](CHANGELOG.md)
+[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.67/Samsung-Phantom-0.3.67-AccessBeta.apk) · [What's changed](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67)
 <!-- access-beta-download:end -->
 
 This is a public pre-release. The release page lists beta expiry and checksum. Phantom checks for a newer beta when opened; downloads require a tap and installation requires confirmation.

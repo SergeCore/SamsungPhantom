@@ -31,4 +31,4 @@ Record tested device, Android/One UI, operator and Root/Shizuku backend. / Ук�
 Use `vX.Y.Z` for approved distribution checkpoints; do not create historical release tags for unshipped candidates and mark beta releases as pre-release. Internal development candidates may remain changelog entries; do not imply they were publicly released. Tags point to the matching reviewed distribution commit, never the private Core source. Preserve actual publication dates. No private source, logs, signing secrets or internal SHA references in public assets.
 Использовать `vX.Y.Z` для одобренных контрольных точек распространения; беты отмечать как pre-release. Внутренние кандидаты могут оставаться в CHANGELOG. Тег относится к соответствующему коммиту витрины, не закрытого Core. Даты публикации фактические.
 
-[Current prepared release and tag status](RELEASE-STATUS.md)
+[Public release status](RELEASE-STATUS.md)
