@@ -4,13 +4,13 @@
 
 # Samsung Phantom
 
-**Stay online. Control your availability.**
+**Pause cellular calls without giving up mobile data.**
 
-*by Serge · SergeCore*
+Independent app for compatible Samsung Galaxy phones running One UI.
 
 `Samsung / One UI` · `Root or Shizuku` · `Access Beta` · `16 languages`
 
-[Русский](README.ru.md) · [Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [Version history](CHANGELOG.md) · [Guide](docs/USER-GUIDE.md) · [Support](https://github.com/SergeCore/SamsungPhantom/issues)
+[Русский](README.ru.md) · [Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases) · [Version history](CHANGELOG.md) · [Guide](docs/USER-GUIDE.md) · [Support](https://github.com/SergeCore/SamsungPhantom/issues)
 
 </div>
 

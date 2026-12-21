@@ -4,13 +4,13 @@
 
 # Samsung Phantom
 
-**Оставайтесь онлайн. Управляйте своей доступностью.**
+**Пауза для сотовых звонков, мобильный интернет остаётся.**
 
-*by Serge · SergeCore*
+Независимое приложение для совместимых Samsung Galaxy с One UI.
 
 `Samsung / One UI` · `Root или Shizuku` · `Access Beta` · `16 языков`
 
-[English](README.md) · [Скачать / Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [История версий](CHANGELOG.md) · [Руководство](docs/USER-GUIDE.md) · [Поддержка](https://github.com/SergeCore/SamsungPhantom/issues)
+[English](README.md) · [Скачать подписанный APK](https://github.com/SergeCore/SamsungPhantom/releases) · [История версий](CHANGELOG.md) · [Руководство](docs/USER-GUIDE.md) · [Поддержка](https://github.com/SergeCore/SamsungPhantom/issues)
 
 </div>
 
