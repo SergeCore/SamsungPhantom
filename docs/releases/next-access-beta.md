@@ -23,6 +23,6 @@
 ## Release gates
 
 - Source commit is recorded and verified before building; do not identify the .58 APK with the unrelated 370 branch.
-- Check the signed APK package, matching Access Beta signing certificate and versionCode > 353.
+- Check the signed APK package, matching Access Beta signing certificate and versionCode >= 354. Keep updates/minimum-new-version-code.txt above the highest versionCode delivered on the same package and certificate, including private test builds. Reserve a code before building, never after the APK is signed.
 - With the real signed feed, install the candidate in place from build 352 and from build 353. Check updater notification, download and package installer, then verify outgoing/incoming calling and mobile data restoration with Phantom off.
 - Publish the immutable artifact first. Switch the signed manifest and README link only after the APK is publicly downloadable and SHA-256 matches. Never reuse build code 353 or change the feed signer.

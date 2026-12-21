@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 
-def validate(candidate, tag, repository, apk_name, previous=None, apk=None):
+def validate(candidate, tag, repository, apk_name, previous=None, apk=None, minimum_version_code=None):
     if repository != "SergeCore/SamsungPhantom" or not re.fullmatch(r"v\d+\.\d+\.\d+", tag):
         raise ValueError("Unexpected repository or tag")
     version = tag[1:]
@@ -26,6 +26,8 @@ def validate(candidate, tag, repository, apk_name, previous=None, apk=None):
         or not re.fullmatch(r"[a-f0-9]{64}", candidate.get("sha256", ""))
     ):
         raise ValueError("Unexpected beta feed fields")
+    if minimum_version_code is not None and expected_code < minimum_version_code:
+        raise ValueError(f"Beta versionCode {expected_code} is below required upgrade floor {minimum_version_code}")
     if previous is not None:
         previous_code = previous["versionCode"]
         if expected_code < previous_code or (expected_code == previous_code and previous != candidate):
@@ -45,6 +47,7 @@ if __name__ == "__main__":
     p.add_argument("apk_name")
     p.add_argument("--previous", type=Path)
     p.add_argument("--apk", type=Path)
+    p.add_argument("--minimum-version-code", type=int)
     args = p.parse_args()
     validate(json.loads(args.candidate.read_bytes()), args.tag, args.repository, args.apk_name,
-             json.loads(args.previous.read_bytes()) if args.previous else None, args.apk)
+             json.loads(args.previous.read_bytes()) if args.previous else None, args.apk, args.minimum_version_code)

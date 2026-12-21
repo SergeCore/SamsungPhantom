@@ -21,6 +21,9 @@ openssl dgst -sha256 -verify .github/scripts/access-beta-feed-public.pem \
   -signature "$scratch/manifest.sig" "$scratch/access-beta.json"
 git show refs/remotes/origin/main:updates/access-beta.json > "$scratch/previous.json"
 verify_args=("$scratch/access-beta.json" "$tag" "$repo" "$apk" --previous "$scratch/previous.json")
+min_code=$(cat updates/minimum-new-version-code.txt)
+[[ "$min_code" =~ ^[1-9][0-9]*$ ]]
+verify_args+=(--minimum-version-code "$min_code")
 python3 "$scratch/validate.py" "${verify_args[@]}"
 
 # The private build must already have attached the reviewed artifacts to a draft.
@@ -62,7 +65,7 @@ python3 "$scratch/validate.py" "${verify_args[@]}" --apk "$scratch/public.apk"
 # Switch the feed only after the actual public asset matches the signed bytes.
 git fetch --no-tags origin refs/heads/main:refs/remotes/origin/main
 git switch --detach refs/remotes/origin/main
-python3 "$scratch/validate.py" "$scratch/access-beta.json" "$tag" "$repo" "$apk" --previous updates/access-beta.json
+python3 "$scratch/validate.py" "$scratch/access-beta.json" "$tag" "$repo" "$apk" --previous updates/access-beta.json --minimum-version-code "$(cat updates/minimum-new-version-code.txt)"
 cp "$scratch/access-beta.json" "$scratch/access-beta.json.sig" updates/
 python3 - "$version" "$scratch/$tag.md" <<'PY'
 from pathlib import Path
