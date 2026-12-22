@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.sergecore.phantom.accessbeta",
+  "versionCode": 373,
+  "versionName": "0.3.73-access-beta.77",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.73/Samsung-Phantom-0.3.73-AccessBeta.apk",
+  "sha256": "00f6cbc9cf83662a960b168ae00cbf5d17f9b406832e6cd1a755ff6f358bf5fd",
+  "sizeBytes": 3121853,
+  "changelogUrl": "https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.73",
+  "releaseNotes": "Защита активации во время звонка, отложенное включение по календарю и расписанию после минуты без звонков, точное отображение причины пропуска и обратного отсчёта."
+}
