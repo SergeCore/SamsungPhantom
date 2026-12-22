@@ -38,3 +38,6 @@ Optional authenticated startup is available for specifically verified manager bu
 
 **Where can I download it? / Где скачать?**  
 Download the signed public Access Beta from [Release status](RELEASE-STATUS.md). It is a pre-release, not a stable version. Do not use unofficial repacks. / Подписанный APK доступен в разделе [Статус выпуска](RELEASE-STATUS.md). Это предварительный, а не стабильный выпуск. Не используйте сторонние перепаковки.
+
+**Will Phantom activate while I am on a call? / Включится ли Phantom во время звонка?**  
+From 0.3.73, a call or unknown call state blocks activation. Enable Resume activation after calls in Settings → Automation to defer eligible calendar/schedule ON until a confirmed minute without calls. A new call resets the timer; expired rules are not retried. / С 0.3.73 звонок или неизвестное состояние блокирует включение. Включите «Возобновлять активацию после звонка» в Настройки → Автоматизация, чтобы отложить актуальное календарное/плановое включение до подтверждённой минуты без звонков. Новый звонок сбрасывает отсчёт; истёкшие правила не повторяются.

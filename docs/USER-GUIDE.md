@@ -35,6 +35,12 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 
 **EN:** Use Turn on for an event when Phantom is off, grant calendar read and exact-alarm permission and confirm an upcoming timed event. OFF is registered before ON. When Phantom is on, choose Turn off at the end of an event from its timer; it belongs to that session and cannot replace a schedule-owned OFF. Eligible events end within 24 hours, excluding all-day/cancelled/declined events. Only selected times are stored. Rescheduling/deleting an event in the system calendar does not automatically alter the Phantom selection; cancel or replace it in Phantom. Reboot does not replay a missed calendar ON, and timely delivery/access is not guaranteed by Android.
 
+## Защита звонков и отложенное включение / Call safety and deferred activation (0.3.73+)
+
+**RU:** Phantom проверяет входящие, исходящие и активные вызовы перед включением; если состояние неизвестно, ON пропускается. Выключение и аварийное восстановление доступны. В Настройки → Автоматизация включите «Возобновлять активацию после звонка», если хотите продолжить ещё актуальное календарное событие или расписание. После подтверждения окончания вызова начнётся отсчёт одной минуты без звонков; новый вызов сбрасывает его. Перед активацией выполняется повторная проверка. Окончание исходного окна не переносится; отменённое, заменённое или истёкшее правило не активируется. По умолчанию функция выключена. Android может задерживать фоновые события.
+
+**EN:** Activation checks ringing, outgoing and ongoing calls; unknown call state blocks ON. OFF and emergency restoration remain available. Enable Settings → Automation → Resume activation after calls to retry a still-valid calendar or schedule window. After confirmed idle, a one-minute countdown appears; a new call resets it. Before ON call state is checked again. Expired, canceled or replaced windows are not resumed, and the original end time is not extended. Off by default; Android may delay background delivery.
+
 ## Расписание и автоматизация / Schedules and automation
 
 **RU:** В Настройки → Расписание добавьте окна с нужными днями недели и временем начала/конца. Окно может переходить через полночь. При пересечении окон Phantom учитывает общий активный период. Автоматическое включение требует валидной сессии и заранее зарегистрированного выключения. Таймер, принадлежащий расписанию, не заменяется обычным таймером. При изменении времени, часового пояса, перезапуске или обновлении сигналы пересматриваются; пропущенное включение не должно проигрываться произвольно. В настройках «Автоматизация» отдельно авторизуйте Tasker, MacroDroid или Automate с уникальным токеном; отзыв подключения отменяет допуск. Не передавайте токен в публичные логи.
@@ -53,4 +59,4 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 
 **EN:** During active sessions or outstanding recovery, a single foreground service observes SIM/eSIM, access and modem state when Android allows it. A saved ON flag is not proof of protection. SIM changes can restore cellular availability; a saved OFF can resume when the compatible original SIM returns. Unknown diagnostic values do not prove an IMS service or calls are disabled. Do not rely on Phantom for emergency availability.
 
-[FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md) · [Complete 0.3.67 release notes](releases/v0.3.67.md)
+[FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md) · [0.3.67 feature overview](releases/v0.3.67.md) · [0.3.73 call safety](releases/v0.3.73.md)

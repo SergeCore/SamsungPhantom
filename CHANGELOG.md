@@ -1,6 +1,8 @@
 # Changelog / История версий
 
-## [0.3.73 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.73)
+## [0.3.73 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.73) — 22 декабря / Dec 22, 2026
+
+[Полные заметки / Full release notes](docs/releases/v0.3.73.md)
 
 **Обновление безопасности активации и новая функция отложенного запуска после звонка.** Продолжение публичной версии 0.3.67.
 
