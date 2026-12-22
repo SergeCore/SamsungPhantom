@@ -8,7 +8,7 @@
 
 *by Serge · SergeCore*
 
-`Samsung / One UI` · `Root or Shizuku` · `Access Beta` · `16 languages`
+`Samsung / One UI` · `Root or Shizuku` · `0.3.67 Access Beta` · `16 languages`
 
 [Русский](README.ru.md) · [Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [Version history](CHANGELOG.md) · [Guide](docs/USER-GUIDE.md) · [Support](https://github.com/SergeCore/SamsungPhantom/issues)
 
@@ -35,7 +35,7 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 
 ## Features
 
-| Area | Available in the candidate |
+| Area | Available in 0.3.67 |
 | --- | --- |
 | Network control | Samsung-focused configuration, SIM selection, physical SIM and eSIM presentation, carrier and access status |
 | Automation | Editable timer tiles, day-of-week schedules, calendar events, Tasker/MacroDroid/Automate, shortcuts, Quick Settings tile and responsive widgets |
@@ -53,6 +53,18 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 - Verified Shizuku builds offer optional authenticated auto-start and access recovery using a protected local token. Actual launch is subject to permission and Android system restrictions.
 
 [Complete 0.3.67 overview and feature history](docs/releases/v0.3.67.md) · [Guide](docs/USER-GUIDE.md)
+
+### Public release history
+
+| Version | Highlights |
+| --- | --- |
+| [**0.3.67** — current](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67) | Calendar activation and end-of-event timers; authorized Shizuku auto-start and access recovery; schedule and SIM/eSIM recovery fixes; truthful background status and notifications; emergency restoration and UI stabilization. |
+| [0.3.52](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52) | Custom timer duration, creation/editing/removal of in-app timer tiles, collapsible timer card and countdown on Home and in the notification. |
+| [0.3.48](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.48) | One-step Download and install, with verification and explicit Android installation confirmation. |
+| [0.3.47](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47) | Download progress, APK verification, system installer and retry after download failure. |
+| [0.3.46](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46) | First public release: update notifications and in-app download, optional dynamic icon, live SIM/eSIM diagnostics refresh. |
+
+The full [release overview](docs/releases/v0.3.67.md) and [changelog](CHANGELOG.md) distinguish public versions from internal development builds.
 
 ### Screenshots
 
@@ -79,7 +91,12 @@ Off by default. Enable it in **Settings → Appearance** if you want it. The ico
 
 ### Recovery and diagnostics
 
-When you turn Phantom off, it restores the original network settings. Diagnostics shows what the device can observe for each SIM, including connectivity, mobile data and voice services. An unknown value does not mean the feature is disabled.
+- **Session restoration:** Phantom saves an initial Master Snapshot and a per-activation Session Snapshot. Turning OFF restores the compatible session settings; emergency restoration uses the compatible initial snapshot and a separate confirmation.
+- **SIM/eSIM changes:** the background monitor warns when cellular availability may have changed. A previously confirmed deferred OFF can resume when the original compatible SIM returns, provided restoration remains safe.
+- **Access loss and restart:** saved recovery state is checked after app restart, device reboot or update, or when privileged access returns. Recovery may use an available authorized Root or Shizuku backend; Android restrictions still apply.
+- **Status and diagnostics:** the notification, Home, widgets and Quick Settings tile reflect confirmed or uncertain state. Wi-Fi and mobile data are distinguished. Diagnostics shows per-SIM radio, data and voice evidence; unknown readings do not establish that a feature is disabled.
+
+See the [complete recovery and safety notes](docs/releases/v0.3.67.md) for limitations.
 
 <!-- access-beta-download:start -->
 ## Download — 0.3.67 Access Beta
