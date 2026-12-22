@@ -25,7 +25,6 @@
 
 APK и подпись от 21 декабря не заменены. Перед обновлением выключите Phantom и проверьте восстановление связи. Поведение модема, автоматизация и звонки зависят от Android, прошивки и оператора. / Original APK and signer unchanged. Turn OFF and verify restoration before updating. Device acceptance and Android/carrier limitations apply.
 
-Срок действия этой Access Beta / This Access Beta expires: **2027-01-04 16:26 UTC**.
 
 ## [0.3.52 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52) — 8 декабря / Dec 8, 2026
 
@@ -73,7 +72,6 @@ APK и подпись от 21 декабря не заменены. Перед �
 
 Turn off Phantom and verify normal connectivity before installing. Confirm the installation in Android. Ordinary and emergency calling may be affected.
 
-Access Beta expires / Срок беты: 2026-12-21 16:30:45 UTC.
 
 ## [0.3.46 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46) — 7 декабря 2026
 

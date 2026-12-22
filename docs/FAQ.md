@@ -24,8 +24,8 @@ Keep the app and recovery data. Reconnect the original SIM profile and authorize
 **Can I update or downgrade? / Можно обновляться или откатываться?**  
 First turn OFF and verify restoration. Android package identity and signer must match; Access Beta and stable channels are not automatically interchangeable. Do not force a downgrade or uninstall an active session to work around signature/version conflicts. / Сначала выключите режим и проверьте восстановление. Пакет и сертификат должны совпадать; бета и стабильная версия не обязательно взаимозаменяемы. Не обходите конфликт подписи или версии принудительным откатом либо удалением активного приложения.
 
-**What happens when an Access Beta expires? / Что происходит по окончании срока беты?**  
-Check the date on the [release page](RELEASE-STATUS.md). Expiration restricts new activation; manual OFF and emergency recovery still use their usual safeguards. / Дата указана на [странице выпуска](RELEASE-STATUS.md). По истечении срока новое включение ограничивается; обычное выключение и аварийное восстановление сохраняют свои проверки.
+**What if a new activation is unavailable? / Что делать, если новое включение недоступно?**  
+Check the in-app status and use the latest approved release. Manual OFF and emergency recovery retain their usual safeguards. / Проверьте статус в приложении и используйте актуальный одобренный выпуск. Обычное выключение и аварийное восстановление сохраняют свои проверки.
 
 **Can I edit the quick timer tiles? / Можно редактировать быстрые плитки таймера?**  
 Yes, from 0.3.52: add, edit or remove up to eight in-app durations (1 minute–24 hours). Changing presets never changes a running timer. / Да, с 0.3.52: добавляйте, редактируйте и удаляйте до восьми интервалов от минуты до 24 часов. Изменение плиток не меняет уже запущенный таймер.

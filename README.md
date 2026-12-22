@@ -104,7 +104,7 @@ See the [complete recovery and safety notes](docs/releases/v0.3.67.md) for limit
 [Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.67/Samsung-Phantom-0.3.67-AccessBeta.apk) · [What's changed](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67)
 <!-- access-beta-download:end -->
 
-This is a public pre-release. The release page lists beta expiry and checksum. Phantom checks for a newer beta when opened; downloads require a tap and installation requires confirmation.
+This is a public pre-release. The release page provides the APK checksum. Phantom checks for a newer beta when opened; downloads require a tap and installation requires confirmation.
 
 ## Compatibility
 
