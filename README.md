@@ -38,11 +38,21 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 | Area | Available in the candidate |
 | --- | --- |
 | Network control | Samsung-focused configuration, SIM selection, physical SIM and eSIM presentation, carrier and access status |
-| Automation | Session timers, schedules, shortcuts, Quick Settings tile and responsive home widgets |
-| Recovery | Return to original network settings and emergency restoration |
+| Automation | Editable timer tiles, day-of-week schedules, calendar events, Tasker/MacroDroid/Automate, shortcuts, Quick Settings tile and responsive widgets |
+| Access | Authorized Root or Shizuku; optional authenticated startup of verified managers, access recovery and pending operations |
+| Recovery | Master/Session Snapshot, original SIM/eSIM return, deferred OFF, emergency restoration and background monitoring |
 | Diagnostics | Independent per-SIM field observations: radio, data, IMS, VoLTE/VoWiFi/VoNR and messaging where evidence is available |
 | Statistics | Separate statistics screen, session summaries and compact home-screen overview |
 | Interface | Crimson & Cyan design, light/dark themes, Phantom radar animation, 16 language resource sets |
+
+### Calendar, schedules and favorite timer tiles
+
+- Since **0.3.52**, add, edit and remove up to eight favorite in-app timer tiles under Configure tiles (1 minute to 24 hours). Editing presets never changes a running timer. Home and the status notification show the countdown.
+- **0.3.67** offers two calendar flows: Turn on for an upcoming event when Phantom is off, or Turn off at the end of an event for the current session. Selected times stay on-device; later calendar edits do not automatically reschedule the selection.
+- Recurring time/day windows support overnight periods. Phantom verifies and registers OFF before automatic activation; stale starts are not indiscriminately replayed.
+- Verified Shizuku builds offer optional authenticated auto-start and access recovery using a protected local token. Actual launch is subject to permission and Android system restrictions.
+
+[Complete 0.3.67 overview and feature history](docs/releases/v0.3.67.md) · [Guide](docs/USER-GUIDE.md)
 
 ### Screenshots
 

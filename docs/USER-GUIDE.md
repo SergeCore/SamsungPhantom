@@ -19,4 +19,38 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 
 Настройки → Оформление → Динамическая иконка приложения. По умолчанию выключена. ON/OFF меняет активную и спящую иконки; восстановление и ошибка отображаются при соответствующих подтверждённых условиях. Во время перехода сохраняется прежний вид. Для статической иконки выключите настройку. One UI может обновить или переместить ярлыки; сообщайте о пропавших или дублирующихся элементах. Настройка не меняет работу телефонии.
 
-[FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md)
+## Таймер и редактируемые плитки / Timer and editable tiles (0.3.52+)
+
+**RU:** Откройте карточку таймера на главном экране или Настройки → «Настроить плитки». Добавьте, измените или удалите до восьми быстрых интервалов от одной минуты до 24 часов. По умолчанию 30, 60 и 120 минут. Создайте свои интервалы в часах и минутах, выберите нужную плитку. Во время работы карточка показывает обратный отсчёт, а остановка таймера не выключает Phantom сама по себе. Редактирование списка плиток не изменяет текущий таймер. Это плитки внутри приложения, а не системные плитки быстрых настроек.
+
+**EN:** Open the timer card or Settings → Configure tiles. Add, edit or remove up to eight presets from one minute to 24 hours; defaults are 30, 60 and 120 minutes. Set hours/minutes and tap a favorite. A running timer shows a countdown; cancelling it does not itself switch Phantom off. Editing presets does not alter a running timer. These are in-app tiles, not system Quick Settings.
+
+## Календарь / Calendar (0.3.67)
+
+**RU:**
+1. Phantom выключен: выберите «Включить на время события», разрешите чтение календаря и точные будильники, выберите предстоящее событие и подтвердите начало/окончание. Включение произойдёт при своевременной доставке и готовом доступе; OFF предварительно регистрируется. Можно отменить план в Phantom.
+2. Phantom включён: в таймере выберите «Выключить в конце события» и подходящее событие. Phantom привязывает выключение к текущей сессии. OFF, принадлежащий расписанию, изменить таким способом нельзя.
+3. События с временем окончания в ближайшие 24 часа, исключаются события на весь день, отменённые и отклонённые. Хранятся выбранные времена, не названия. Перенос или удаление встречи в системном календаре сам по себе не изменяет выбранное время Phantom: отмените/замените вручную. После перезагрузки старое календарное включение не проигрывается.
+4. Если Android не доставил сигнал вовремя, нет права на точный будильник, нужного доступа или привязка SIM неизвестна, режим не должен начинаться вслепую. Автоматизированное покрытие не доказывает доставку в глубоком сне на каждой прошивке.
+
+**EN:** Use Turn on for an event when Phantom is off, grant calendar read and exact-alarm permission and confirm an upcoming timed event. OFF is registered before ON. When Phantom is on, choose Turn off at the end of an event from its timer; it belongs to that session and cannot replace a schedule-owned OFF. Eligible events end within 24 hours, excluding all-day/cancelled/declined events. Only selected times are stored. Rescheduling/deleting an event in the system calendar does not automatically alter the Phantom selection; cancel or replace it in Phantom. Reboot does not replay a missed calendar ON, and timely delivery/access is not guaranteed by Android.
+
+## Расписание и автоматизация / Schedules and automation
+
+**RU:** В Настройки → Расписание добавьте окна с нужными днями недели и временем начала/конца. Окно может переходить через полночь. При пересечении окон Phantom учитывает общий активный период. Автоматическое включение требует валидной сессии и заранее зарегистрированного выключения. Таймер, принадлежащий расписанию, не заменяется обычным таймером. При изменении времени, часового пояса, перезапуске или обновлении сигналы пересматриваются; пропущенное включение не должно проигрываться произвольно. В настройках «Автоматизация» отдельно авторизуйте Tasker, MacroDroid или Automate с уникальным токеном; отзыв подключения отменяет допуск. Не передавайте токен в публичные логи.
+
+**EN:** Add recurring windows with day-of-week selections, including overnight periods; overlapping windows are treated as a combined active period. A valid session and OFF alarm are required before automatic ON. A schedule-owned timer is protected from ordinary timer replacement. Alarms reconcile on clock/time-zone changes, reboot and app update. Explicitly pair Tasker, MacroDroid or Automate in Settings → Automation; separate tokens and command freshness checks are used, and revocation removes authorization. Never share tokens in public logs.
+
+## Shizuku и восстановление / Shizuku and recovery
+
+**RU:** В Настройки → Менеджеры Shizuku выберите установленный менеджер. Приложение проверяет Binder и разрешение, а не факт установки. Для проверенных официальных сборок thedjchi, Shizuku+ и Shizuku Next, в том числе проверенной 14.0.47, при наличии совместимого механизма можно выбрать «Сохранить для автозапуска»: токен защищён локальным Android Keystore и привязан к этой установке. Сохранение не включает Phantom. В активном режиме, при наступлении OFF либо перед актуальным календарным/плановым стартом может быть сделана ограниченная попытка вернуть доступ. Остальные сборки запускайте штатным интерфейсом менеджера. При смене или удалении менеджера, отзыве прав/токена автозапуск не обещается. Если управление потеряно, дождитесь/верните авторизованный доступ и проверяйте результат восстановления, не перезаписывайте несовместимые снимки и не удаляйте приложение.
+
+**EN:** In Settings → Shizuku managers, select the installed manager. Binder service readiness and permission are verified independently. Supported official builds of thedjchi, Shizuku+ and Shizuku Next (including verified 14.0.47) offer Save for auto-start when supported. The token is protected by Android Keystore and bound to that installation. Saving does not activate Phantom. A bounded request may restore access during an active session, at OFF, or before a valid schedule/calendar start. Use the manager UI for other versions. Revocation, replacement and Android force-stop can prevent recovery. Reconnect original SIM/authorized access and verify restoration; keep the app and recovery data intact.
+
+## Фоновый контроль / Background monitoring
+
+**RU:** Во время активной или незавершённой сессии Phantom отслеживает SIM/eSIM, состояние доступа и модема через одну фоновую службу, когда Android это разрешает. Старый флаг «Включено» не подтверждает текущую защиту. При смене SIM предупреждается о возможном возвращении сотовой связи; сохранённое OFF может продолжиться при возврате совместимой исходной SIM. Неизвестные данные в диагностике — не доказательство отключения IMS/звонков. Не пользуйтесь Phantom там, где нужна гарантированная экстренная связь.
+
+**EN:** During active sessions or outstanding recovery, a single foreground service observes SIM/eSIM, access and modem state when Android allows it. A saved ON flag is not proof of protection. SIM changes can restore cellular availability; a saved OFF can resume when the compatible original SIM returns. Unknown diagnostic values do not prove an IMS service or calls are disabled. Do not rely on Phantom for emergency availability.
+
+[FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md) · [Complete 0.3.67 release notes](releases/v0.3.67.md)

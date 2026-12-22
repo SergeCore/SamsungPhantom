@@ -1,21 +1,29 @@
 # Changelog / История версий
 
-## [0.3.67 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67)
+## [0.3.67 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67) — 21 декабря / Dec 21, 2026
+
+Первый публичный выпуск после 0.3.52. Полный обзор возможностей и изменений: [расширенные заметки выпуска / full release notes](docs/releases/v0.3.67.md).
 
 ### Добавлено / Added
-- Предупреждение при смене SIM или eSIM: мобильная связь может восстановиться, пока Phantom проверяет защиту. / Switching SIM or eSIM now shows a warning that cellular service may return while Phantom rechecks protection.
+- Выбор календарного события для ON в начале и OFF в конце; в уже активной сессии выбор конца события как таймера. / Calendar event ON/OFF window and active-session event-end timer.
+- Выбор менеджера Shizuku и добровольный авторизованный автозапуск проверенных сборок с локальным защищённым токеном. / Manager selection and optional authenticated startup of verified Shizuku builds using a protected local token.
+- Предупреждение при смене SIM/eSIM: сотовая доступность может измениться. / Warning on SIM/eSIM switch that cellular availability may change.
 
 ### Изменено / Changed
-- Статусное уведомление не должно показывать активную защиту, пока состояние не подтверждено повторной проверкой. Доступность Wi-Fi показывается отдельно. / Phantom reports protection as active only after a fresh check; Wi-Fi status is reported separately.
-- «Статистика», «Настройки», «Диагностика» и другие служебные экраны получили компактные заголовки, которые остаются на месте при прокрутке. «Аварийное восстановление» снова сразу под заголовком главного экрана. / Utility screens now have compact, fixed headers. Emergency recovery is back just below the Home header.
+- Фоновая служба и статус требуют свежего подтверждения защиты; Wi-Fi и мобильная сеть различаются. / Background monitoring and status require fresh verification; Wi-Fi is separate from mobile connectivity.
+- Улучшено восстановление доступа, разрешений, расписаний и текущего таймера после перезапуска, обновления, изменений даты и часового пояса. / Improved recovery of access, schedules and timers across restart, update and clock/time-zone changes.
+- Компактные неподвижные заголовки экранов; аварийное восстановление рядом с заголовком Home. / Compact fixed headers and emergency restoration near the Home header.
 
 ### Исправлено / Fixed
-- Уже подтверждённое выключение может продолжиться автоматически, когда возвращается исходная совместимая SIM. Если настройки нельзя безопасно восстановить, Phantom объясняет, что делать дальше. / An already confirmed turn-off can resume when the original compatible SIM returns. If a safe restore is not possible, Phantom explains the next step.
+- Ранее подтверждённый OFF может продолжиться при возврате совместимой исходной SIM; несовместимые снимки и неопределённые записи не применяются вслепую. / A previously confirmed deferred OFF may resume on the compatible original SIM; mismatched snapshots and uncertain writes are not blindly applied.
+- OFF календаря и расписания регистрируется прежде ON; устранены гонки при замене таймеров, повторных сигналах и устаревших действиях интерфейса. / Calendar/schedule OFF is registered before ON; timer replacement, duplicate delivery and stale UI actions were hardened.
+- Предупреждения, прокрутка, состояние плиток, виджетов и уведомлений улучшены без отключения исходных механизмов восстановления. / Improved warnings, scrolling, tile/widget/notification consistency without removing recovery safeguards.
 
-### Установка / Installation
-Выключите Phantom и убедитесь, что обычная связь восстановилась. Установите APK поверх текущей публичной Access Beta, не удаляя приложение. Android попросит подтвердить установку. Смена SIM и поведение звонков, включая экстренные, зависят от устройства, прошивки и оператора.
+### Функции предыдущих версий / Retained features
+- **0.3.52:** собственные интервалы таймера и редактирование быстрых плиток, раскрывающаяся карточка и обратный отсчёт. / Custom timer durations and editable quick tiles, collapsible card and countdown.
+- **0.3.46–0.3.48:** встроенная загрузка проверенных APK и подтверждаемая пользователем установка. / Verified in-app downloads and user-confirmed Android installation.
 
-Turn off Phantom and verify normal connectivity before installing over the existing public Access Beta; do not uninstall it first. Android will ask you to confirm installation. SIM switching and calling behavior, including emergency calling, depend on the device, firmware, and carrier.
+APK и подпись от 21 декабря не заменены. Перед обновлением выключите Phantom и проверьте восстановление связи. Поведение модема, автоматизация и звонки зависят от Android, прошивки и оператора. / Original APK and signer unchanged. Turn OFF and verify restoration before updating. Device acceptance and Android/carrier limitations apply.
 
 Срок действия этой Access Beta / This Access Beta expires: **2027-01-04 16:26 UTC**.
 

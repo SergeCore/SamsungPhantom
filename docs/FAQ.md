@@ -27,5 +27,14 @@ First turn OFF and verify restoration. Android package identity and signer must 
 **What happens when an Access Beta expires? / Что происходит по окончании срока беты?**  
 Check the date on the [release page](RELEASE-STATUS.md). Expiration restricts new activation; manual OFF and emergency recovery still use their usual safeguards. / Дата указана на [странице выпуска](RELEASE-STATUS.md). По истечении срока новое включение ограничивается; обычное выключение и аварийное восстановление сохраняют свои проверки.
 
+**Can I edit the quick timer tiles? / Можно редактировать быстрые плитки таймера?**  
+Yes, from 0.3.52: add, edit or remove up to eight in-app durations (1 minute–24 hours). Changing presets never changes a running timer. / Да, с 0.3.52: добавляйте, редактируйте и удаляйте до восьми интервалов от минуты до 24 часов. Изменение плиток не меняет уже запущенный таймер.
+
+**Will Phantom follow edits in my calendar? / Phantom отслеживает перенос встречи?**  
+0.3.67 uses the explicitly selected start/end times; it does not continuously synchronize the calendar. Replace or cancel your selection in Phantom if a meeting changes. / 0.3.67 сохраняет выбранные времена, а не постоянно синхронизирует календарь. Если встречу перенесли, замените или отмените окно в Phantom.
+
+**Can Phantom start Shizuku after access is lost? / Может Phantom автоматически вернуть Shizuku?**  
+Optional authenticated startup is available for specifically verified manager builds. Save the token locally in the selected manager setup; other versions require manual start. Verified Binder access, Android limits and actual restoration still matter. / Для проверенных сборок менеджера есть необязательный авторизованный автозапуск. Сохраните токен в настройках выбранного менеджера; другие версии запускаются вручную. Действующий Binder, ограничения Android и проверка восстановления обязательны.
+
 **Where can I download it? / Где скачать?**  
 Download the signed public Access Beta from [Release status](RELEASE-STATUS.md). It is a pre-release, not a stable version. Do not use unofficial repacks. / Подписанный APK доступен в разделе [Статус выпуска](RELEASE-STATUS.md). Это предварительный, а не стабильный выпуск. Не используйте сторонние перепаковки.
