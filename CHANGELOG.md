@@ -27,7 +27,9 @@ APK и подпись от 21 декабря не заменены. Перед �
 
 Срок действия этой Access Beta / This Access Beta expires: **2027-01-04 16:26 UTC**.
 
-## [0.3.52 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52)
+## [0.3.52 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52) — 8 декабря / Dec 8, 2026
+
+[Полные заметки выпуска / Full release notes](docs/releases/v0.3.52.md).
 
 ### Добавлено / Added
 - Своё время автовыключения в часах и минутах. Быстрые плитки можно добавлять, редактировать и удалять. / Set a custom auto-off duration and edit your quick timer presets.
@@ -39,7 +41,9 @@ APK и подпись от 21 декабря не заменены. Перед �
 ### Исправлено / Fixed
 - Статусное уведомление показывает обратный отсчёт при активном таймере. / The status notification counts down while a timer is active.
 
-## [0.3.48 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.48)
+## [0.3.48 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.48) — 7 декабря / Dec 7, 2026
+
+[Полные заметки выпуска / Full release notes](docs/releases/v0.3.48.md).
 
 ### Добавлено / Added
 - Кнопка «Скачать и установить» показывает ход скачивания и после проверки открывает установщик. / Download and install now opens Android’s installer after verification.
@@ -51,6 +55,8 @@ APK и подпись от 21 декабря не заменены. Перед �
 - Если вы вышли из Phantom, установщик не откроется сам. / The installer does not open on its own after you leave Phantom.
 
 ## [0.3.47 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47) — 7 декабря 2026
+
+[Полные заметки выпуска / Full release notes](docs/releases/v0.3.47.md).
 
 ### Добавлено / Added
 - На главной видны процент загрузки и кнопка установки проверенного обновления. / Home shows update progress and offers installation after verification.
@@ -70,6 +76,8 @@ Turn off Phantom and verify normal connectivity before installing. Confirm the i
 Access Beta expires / Срок беты: 2026-12-21 16:30:45 UTC.
 
 ## [0.3.46 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46) — 7 декабря 2026
+
+[Полные заметки выпуска / Full release notes](docs/releases/v0.3.46.md).
 
 Первый публичный выпуск / First public release.
 
