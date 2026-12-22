@@ -99,9 +99,9 @@ Off by default. Enable it in **Settings → Appearance** if you want it. The ico
 See the [complete recovery and safety notes](docs/releases/v0.3.67.md) for limitations.
 
 <!-- access-beta-download:start -->
-## Download — 0.3.67 Access Beta
+## Download — 0.3.73 Access Beta
 
-[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.67/Samsung-Phantom-0.3.67-AccessBeta.apk) · [What's changed](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67)
+[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.73) · [What's changed](CHANGELOG.md)
 <!-- access-beta-download:end -->
 
 This is a public pre-release. The release page provides the APK checksum. Phantom checks for a newer beta when opened; downloads require a tap and installation requires confirmation.
