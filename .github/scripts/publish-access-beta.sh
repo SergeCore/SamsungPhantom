@@ -5,7 +5,23 @@ repo=${GITHUB_REPOSITORY:?}
 [[ "$repo" = SergeCore/SamsungPhantom && "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
 version=${tag#v}
 apk="Samsung-Phantom-$version-AccessBeta.apk"
-staged="updates/staged/$tag"
+# Migration begins with version code 397; legacy tags keep their original feed.
+# Never sign here: only verify a separately staged signed manifest.
+code=$(python3 - "$version" <<'PYCODE'
+import sys
+a,b,c = map(int,sys.argv[1].split("."))
+print(a*10000+b*100+c)
+PYCODE
+)
+if (( code >= 397 )); then
+  staged="updates/staged-v2/$tag"
+  feed="updates/access-beta-v2.json"
+  key=".github/scripts/access-beta-feed-v2-public.pem"
+else
+  staged="updates/staged/$tag"
+  feed="updates/access-beta.json"
+  key=".github/scripts/access-beta-feed-public.pem"
+fi
 notes="docs/releases/$tag.md"
 test -s "$notes"
 for section in Added Changed Fixed; do grep -Eq "^#{2,3} .*\b$section\b" "$notes"; done
@@ -17,9 +33,17 @@ trap 'rm -rf -- "$scratch"' EXIT
 cp "$staged/access-beta.json" "$staged/access-beta.json.sig" "$notes" "$scratch/"
 cp .github/scripts/validate-access-beta.py "$scratch/validate.py"
 base64 -d "$scratch/access-beta.json.sig" > "$scratch/manifest.sig"
-openssl dgst -sha256 -verify .github/scripts/access-beta-feed-public.pem \
+openssl dgst -sha256 -verify "$key" \
   -signature "$scratch/manifest.sig" "$scratch/access-beta.json"
-git show refs/remotes/origin/main:updates/access-beta.json > "$scratch/previous.json"
+# The very first v2 release uses the legacy published manifest only as a
+# monotonic version floor. Never replace that legacy manifest or its proof.
+if git cat-file -e "refs/remotes/origin/main:$feed" 2>/dev/null; then
+  git show "refs/remotes/origin/main:$feed" > "$scratch/previous.json"
+elif [[ "$feed" == updates/access-beta-v2.json ]]; then
+  git show refs/remotes/origin/main:updates/access-beta.json > "$scratch/previous.json"
+else
+  exit 1
+fi
 verify_args=("$scratch/access-beta.json" "$tag" "$repo" "$apk" --previous "$scratch/previous.json")
 python3 "$scratch/validate.py" "${verify_args[@]}"
 
@@ -62,8 +86,13 @@ python3 "$scratch/validate.py" "${verify_args[@]}" --apk "$scratch/public.apk"
 # Switch the feed only after the actual public asset matches the signed bytes.
 git fetch --no-tags origin refs/heads/main:refs/remotes/origin/main
 git switch --detach refs/remotes/origin/main
-python3 "$scratch/validate.py" "$scratch/access-beta.json" "$tag" "$repo" "$apk" --previous updates/access-beta.json
-cp "$scratch/access-beta.json" "$scratch/access-beta.json.sig" updates/
+previous_feed="$feed"
+if [[ ! -f "$previous_feed" && "$feed" == updates/access-beta-v2.json ]]; then
+  previous_feed=updates/access-beta.json
+fi
+python3 "$scratch/validate.py" "$scratch/access-beta.json" "$tag" "$repo" "$apk" --previous "$previous_feed"
+cp "$scratch/access-beta.json" "$feed"
+cp "$scratch/access-beta.json.sig" "$feed.sig"
 python3 - "$version" "$scratch/$tag.md" <<'PY'
 from pathlib import Path
 import re,sys
@@ -92,7 +121,7 @@ for readme, title, download, changes in (
     else:
         print(f"Skipped {readme}: one download marker block is required")
 PY
-git add -- updates/access-beta.json updates/access-beta.json.sig CHANGELOG.md README.md README.ru.md
+git add -- "$feed" "$feed.sig" CHANGELOG.md README.md README.ru.md
 if ! git diff --cached --quiet; then
   git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update Access Beta feed for $tag"
   git push origin HEAD:main
