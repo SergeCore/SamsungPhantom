@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.sergecore.phantom.accessbeta",
+  "versionCode": 397,
+  "versionName": "0.3.97-access-beta.101",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.97/Samsung-Phantom-0.3.97-AccessBeta.apk",
+  "sha256": "745e2a2c4e11a0f026d2f36ce9e094bbecec8009469a6b89a3eb39a6110edb86",
+  "sizeBytes": 3472225,
+  "changelogUrl": "https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.97",
+  "releaseNotes": "Дополнительная проверка связи USSD, экспериментальный рабочий профиль, расширенный Guardian и история. Технический переход на новый OTA-канал."
+}
