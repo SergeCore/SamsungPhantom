@@ -72,7 +72,9 @@ if [[ "${GITHUB_EVENT_NAME:-push}" == workflow_dispatch ]]; then
 fi
 
 if jq -e '.draft' <<<"$release" >/dev/null; then
-  jq -n --arg name "Samsung Phantom $version Access Beta" --rawfile body "$notes" \
+  release_name="Samsung Phantom $version Access Beta"
+  if [[ "$tag" == v0.3.97 ]]; then release_name+=" — Christmas update 🎄"; fi
+  jq -n --arg name "$release_name" --rawfile body "$notes" \
     '{name:$name,body:$body,draft:false,prerelease:true,make_latest:"false"}' |
     gh api -X PATCH "repos/$repo/releases/$rid" --input - --jq '.html_url'
 else
