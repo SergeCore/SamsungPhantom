@@ -50,11 +50,11 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 
 ### Calendar, schedules and favorite timer tiles
 
-- **0.3.73** checks call state before activation. Settings → Automation → **Resume activation after calls** (off by default) defers eligible calendar/schedule activation until a confirmed minute without calls, with countdown on Home and a fresh check before activation. A new call resets the countdown; expired windows are never restarted.
-- **0.3.67** offers two calendar flows: Turn on for an upcoming event when Phantom is off, or Turn off at the end of an event for the current session. Selected times stay on-device; later calendar edits do not automatically reschedule the selection.
+- Phantom checks call state before activation. Settings → Automation → **Resume activation after calls** (off by default) defers eligible calendar/schedule activation until a confirmed minute without calls, with countdown on Home and a fresh check before activation. A new call resets the countdown; expired windows are never restarted.
+- Calendar events support two flows: Turn on for an upcoming event when Phantom is off, or Turn off at the end of an event for the current session. Selected times stay on-device; later calendar edits do not automatically reschedule the selection.
 - Recurring time/day windows support overnight periods. Phantom verifies and registers OFF before automatic activation; stale starts are not indiscriminately replayed.
 - Verified Shizuku builds offer optional authenticated auto-start and access recovery using a protected local token. Actual launch is subject to permission and Android system restrictions.
-- Since **0.3.52**, add, edit and remove up to eight favorite in-app timer tiles under Configure tiles (1 minute to 24 hours). Editing presets never changes a running timer. Home and the status notification show the countdown.
+- Add, edit and remove up to eight favorite in-app timer tiles under Configure tiles (1 minute to 24 hours). Editing presets never changes a running timer. Home and the status notification show the countdown.
 
 [0.3.67 feature overview](docs/releases/v0.3.67.md) · [0.3.73 hotfix and new feature](docs/releases/v0.3.73.md) · [Guide](docs/USER-GUIDE.md)
 
