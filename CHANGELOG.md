@@ -1,5 +1,41 @@
 # Changelog / История версий
 
+## [0.3.97 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.97)
+
+### Что нового
+
+**Проверка связи (USSD)** помогает понять, восстановилась ли связь после выключения Phantom. В Настройках → Автоматизация → Проверка связи выберите SIM и бесплатный информационный код оператора. Проверку можно запускать вручную или автоматически. На LTE после выключения Phantom ожидание ответа увеличено до минуты, повторные запросы не накапливаются. Это дополнительная диагностика, а не гарантия звонков и SMS.
+
+**Guardian** теперь подробнее ведёт историю работы приложения: что происходило при включении, выключении и восстановлении связи. Журнал помогает понять причину неполадок, быстро найти нужное событие и поделиться диагностикой. Добавлены поиск, фильтры и экспорт журнала.
+
+**Рабочий профиль** позволяет на совместимых Samsung автоматически включать Phantom, когда рабочий профиль приостановлен, и выключать этот режим при возобновлении профиля. Это экспериментальная опция для уже настроенного рабочего профиля. Включается отдельно в Настройках → Автоматизация; по умолчанию выключена.
+
+Немного обновили интерфейс, улучшили обработку проверок связи и исправили мелкие ошибки.
+
+**Как обновиться:** установите APK поверх предыдущей официальной Access Beta, не удаляя приложение. Сначала выключите Phantom и проверьте связь. Это одноразовый переход на обновлённый канал OTA. Если Android сообщает о несовместимости подписи, не удаляйте приложение.
+
+### What's new
+
+#### Added
+
+**Connection check (USSD)** helps you check whether cellular service has recovered after switching Phantom off. Choose your SIM and a free informational carrier code under Settings → Automation → Connection check. Run it manually or enable it automatically. This is a diagnostic aid, not proof of voice or SMS availability.
+
+**Guardian** now provides a more detailed history of the app’s activity, including mode changes and connection recovery. It helps you understand what happened, find relevant events and share diagnostics, with search, filters and journal export.
+
+**Work Profile** adds optional experimental automation on compatible Samsung devices: Phantom can activate when an existing work profile is paused and restore that session when the profile resumes. Enable it separately in Settings → Automation; it is off by default.
+
+#### Changed
+
+Refreshed the interface slightly. LTE connection checks after switching Phantom OFF now wait up to one minute; earlier responses finish immediately.
+
+#### Fixed
+
+Duplicate USSD requests no longer accumulate. Improved connection-check coordination and recovery feedback, and fixed minor bugs.
+
+**How to update:** install the APK over the previous official Access Beta without uninstalling. Turn Phantom OFF and verify connectivity first. This is a one-time migration to the updated OTA channel. Do not uninstall if Android reports a signature mismatch.
+
+Version: 0.3.97-access-beta.101 (397). Physical device acceptance of this build is pending.
+
 ## [0.3.73 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.73) — 22 декабря / Dec 22, 2026
 
 [Полные заметки / Full release notes](docs/releases/v0.3.73.md)
