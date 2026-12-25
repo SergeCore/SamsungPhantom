@@ -28,10 +28,10 @@ First turn OFF and verify restoration. Android package identity and signer must 
 Check the in-app status and use the latest approved release. Manual OFF and emergency recovery retain their usual safeguards. / Проверьте статус в приложении и используйте актуальный одобренный выпуск. Обычное выключение и аварийное восстановление сохраняют свои проверки.
 
 **Can I edit the quick timer tiles? / Можно редактировать быстрые плитки таймера?**  
-Yes, from 0.3.52: add, edit or remove up to eight in-app durations (1 minute–24 hours). Changing presets never changes a running timer. / Да, с 0.3.52: добавляйте, редактируйте и удаляйте до восьми интервалов от минуты до 24 часов. Изменение плиток не меняет уже запущенный таймер.
+Yes: add, edit or remove up to eight in-app durations (1 minute–24 hours). Changing presets never changes a running timer. / Да: добавляйте, редактируйте и удаляйте до восьми интервалов от минуты до 24 часов. Изменение плиток не меняет уже запущенный таймер.
 
 **Will Phantom follow edits in my calendar? / Phantom отслеживает перенос встречи?**  
-0.3.67 uses the explicitly selected start/end times; it does not continuously synchronize the calendar. Replace or cancel your selection in Phantom if a meeting changes. / 0.3.67 сохраняет выбранные времена, а не постоянно синхронизирует календарь. Если встречу перенесли, замените или отмените окно в Phantom.
+Phantom uses the explicitly selected start/end times; it does not continuously synchronize the calendar. Replace or cancel your selection in Phantom if a meeting changes. / Phantom сохраняет выбранные времена, а не постоянно синхронизирует календарь. Если встречу перенесли, замените или отмените окно в Phantom.
 
 **Can Phantom start Shizuku after access is lost? / Может Phantom автоматически вернуть Shizuku?**  
 Optional authenticated startup is available for specifically verified manager builds. Save the token locally in the selected manager setup; other versions require manual start. Verified Binder access, Android limits and actual restoration still matter. / Для проверенных сборок менеджера есть необязательный авторизованный автозапуск. Сохраните токен в настройках выбранного менеджера; другие версии запускаются вручную. Действующий Binder, ограничения Android и проверка восстановления обязательны.
@@ -40,4 +40,16 @@ Optional authenticated startup is available for specifically verified manager bu
 Download the signed public Access Beta from [Release status](RELEASE-STATUS.md). It is a pre-release, not a stable version. Do not use unofficial repacks. / Подписанный APK доступен в разделе [Статус выпуска](RELEASE-STATUS.md). Это предварительный, а не стабильный выпуск. Не используйте сторонние перепаковки.
 
 **Will Phantom activate while I am on a call? / Включится ли Phantom во время звонка?**  
-From 0.3.73, a call or unknown call state blocks activation. Enable Resume activation after calls in Settings → Automation to defer eligible calendar/schedule ON until a confirmed minute without calls. A new call resets the timer; expired rules are not retried. / С 0.3.73 звонок или неизвестное состояние блокирует включение. Включите «Возобновлять активацию после звонка» в Настройки → Автоматизация, чтобы отложить актуальное календарное/плановое включение до подтверждённой минуты без звонков. Новый звонок сбрасывает отсчёт; истёкшие правила не повторяются.
+A call or unknown call state blocks activation. Enable Resume activation after calls in Settings → Automation to defer eligible calendar/schedule ON until a confirmed minute without calls. A new call resets the timer; expired rules are not retried. / Звонок или неизвестное состояние блокирует включение. Включите «Возобновлять активацию после звонка» в Настройки → Автоматизация, чтобы отложить актуальное календарное/плановое включение до подтверждённой минуты без звонков. Новый звонок сбрасывает отсчёт; истёкшие правила не повторяются.
+
+**Why does the previous Access Beta not offer 0.3.97 through OTA? / Почему прежняя Access Beta не предлагает 0.3.97 через OTA?**  
+0.3.97 uses an updated authenticated update channel. Install the official APK over the previous official Access Beta manually once, with Phantom OFF; do not uninstall or bypass a signature mismatch. / 0.3.97 использует обновлённый защищённый канал OTA. Один раз установите официальный APK вручную поверх предыдущей официальной Access Beta, выключив Phantom. Не удаляйте приложение и не обходите конфликт подписи.
+
+**What is USSD used for? / Зачем нужна проверка USSD?**  
+It is optional additional connection diagnostics, not proof of voice, SMS or data availability. Choose a free informational operator code and SIM in Settings → Automation; use manual or opt-in automatic checks. / Это дополнительная диагностика, а не гарантия звонков, SMS или интернета. В Настройки → Автоматизация выберите SIM и бесплатный информационный код оператора; проверку можно запускать вручную или автоматически по желанию.
+
+**What does Guardian record? / Что записывает Guardian?**  
+Guardian and History record mode changes, recovery, timing and diagnostic outcomes, including unknown states. Search, filter and share a diagnostic ZIP when needed; review sensitive information before sharing. / Guardian и «История» записывают переключения режима, восстановление, время и результаты диагностики, включая неизвестные состояния. Используйте поиск, фильтры и экспорт ZIP, проверяя отчёт перед отправкой.
+
+**What does Work Profile automation do? / Для чего нужна автоматизация рабочего профиля?**  
+On supported Samsung Android 15+ devices with an existing single managed profile, optionally activate Phantom when the profile is paused and restore that session when the profile resumes. Experimental and off by default. / На поддерживаемых Samsung с Android 15+ и уже созданным одним рабочим профилем можно включить Phantom при приостановке профиля и завершить тот же сеанс при его возобновлении. Экспериментальная функция выключена по умолчанию.

@@ -19,13 +19,13 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 
 Настройки → Оформление → Динамическая иконка приложения. По умолчанию выключена. ON/OFF меняет активную и спящую иконки; восстановление и ошибка отображаются при соответствующих подтверждённых условиях. Во время перехода сохраняется прежний вид. Для статической иконки выключите настройку. One UI может обновить или переместить ярлыки; сообщайте о пропавших или дублирующихся элементах. Настройка не меняет работу телефонии.
 
-## Таймер и редактируемые плитки / Timer and editable tiles (0.3.52+)
+## Таймер и редактируемые плитки / Timer and editable tiles
 
 **RU:** Откройте карточку таймера на главном экране или Настройки → «Настроить плитки». Добавьте, измените или удалите до восьми быстрых интервалов от одной минуты до 24 часов. По умолчанию 30, 60 и 120 минут. Создайте свои интервалы в часах и минутах, выберите нужную плитку. Во время работы карточка показывает обратный отсчёт, а остановка таймера не выключает Phantom сама по себе. Редактирование списка плиток не изменяет текущий таймер. Это плитки внутри приложения, а не системные плитки быстрых настроек.
 
 **EN:** Open the timer card or Settings → Configure tiles. Add, edit or remove up to eight presets from one minute to 24 hours; defaults are 30, 60 and 120 minutes. Set hours/minutes and tap a favorite. A running timer shows a countdown; cancelling it does not itself switch Phantom off. Editing presets does not alter a running timer. These are in-app tiles, not system Quick Settings.
 
-## Календарь / Calendar (0.3.67)
+## Календарь / Calendar
 
 **RU:**
 1. Phantom выключен: выберите «Включить на время события», разрешите чтение календаря и точные будильники, выберите предстоящее событие и подтвердите начало/окончание. Включение произойдёт при своевременной доставке и готовом доступе; OFF предварительно регистрируется. Можно отменить план в Phantom.
@@ -35,7 +35,7 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 
 **EN:** Use Turn on for an event when Phantom is off, grant calendar read and exact-alarm permission and confirm an upcoming timed event. OFF is registered before ON. When Phantom is on, choose Turn off at the end of an event from its timer; it belongs to that session and cannot replace a schedule-owned OFF. Eligible events end within 24 hours, excluding all-day/cancelled/declined events. Only selected times are stored. Rescheduling/deleting an event in the system calendar does not automatically alter the Phantom selection; cancel or replace it in Phantom. Reboot does not replay a missed calendar ON, and timely delivery/access is not guaranteed by Android.
 
-## Защита звонков и отложенное включение / Call safety and deferred activation (0.3.73+)
+## Защита звонков и отложенное включение / Call safety and deferred activation
 
 **RU:** Phantom проверяет входящие, исходящие и активные вызовы перед включением; если состояние неизвестно, ON пропускается. Выключение и аварийное восстановление доступны. В Настройки → Автоматизация включите «Возобновлять активацию после звонка», если хотите продолжить ещё актуальное календарное событие или расписание. После подтверждения окончания вызова начнётся отсчёт одной минуты без звонков; новый вызов сбрасывает его. Перед активацией выполняется повторная проверка. Окончание исходного окна не переносится; отменённое, заменённое или истёкшее правило не активируется. По умолчанию функция выключена. Android может задерживать фоновые события.
 
@@ -46,6 +46,24 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 **RU:** В Настройки → Расписание добавьте окна с нужными днями недели и временем начала/конца. Окно может переходить через полночь. При пересечении окон Phantom учитывает общий активный период. Автоматическое включение требует валидной сессии и заранее зарегистрированного выключения. Таймер, принадлежащий расписанию, не заменяется обычным таймером. При изменении времени, часового пояса, перезапуске или обновлении сигналы пересматриваются; пропущенное включение не должно проигрываться произвольно. В настройках «Автоматизация» отдельно авторизуйте Tasker, MacroDroid или Automate с уникальным токеном; отзыв подключения отменяет допуск. Не передавайте токен в публичные логи.
 
 **EN:** Add recurring windows with day-of-week selections, including overnight periods; overlapping windows are treated as a combined active period. A valid session and OFF alarm are required before automatic ON. A schedule-owned timer is protected from ordinary timer replacement. Alarms reconcile on clock/time-zone changes, reboot and app update. Explicitly pair Tasker, MacroDroid or Automate in Settings → Automation; separate tokens and command freshness checks are used, and revocation removes authorization. Never share tokens in public logs.
+
+## Проверка связи USSD / USSD connection check
+
+**RU:** Настройки → Автоматизация → Проверка связи. Выберите соответствующую SIM и бесплатный информационный код оператора. При выключенном Phantom проверьте его вручную; автопроверка включается отдельно и по умолчанию выключена. На LTE после выключения Phantom ответ может ожидаться до 60 секунд, ранний ответ завершает проверку сразу. Повторные запросы не накапливаются. Результат USSD не подтверждает доступность звонков, SMS или интернета: проверяйте их отдельно.
+
+**EN:** Settings → Automation → Connection check. Select the corresponding SIM and a free informational carrier code. Test manually with Phantom OFF; automatic checking is opt-in. LTE checks after switching Phantom OFF can wait up to 60 seconds and finish on an early response without accumulating duplicate requests. Check voice, SMS and data independently.
+
+## Guardian и история / Guardian and event history
+
+**RU:** Вкладка «История» показывает события переключения режима, восстановления и диагностики, время и подтверждённое либо неизвестное состояние. Используйте поиск и фильтры, чтобы найти нужное событие. Диагностический ZIP можно отправить через стандартное меню Android из истории. Перед отправкой проверьте отчёт на чувствительные данные.
+
+**EN:** History shows mode transitions, recovery and diagnostics, timing, and confirmed or unknown states. Use search and filters to locate an event. Share a diagnostic ZIP via Android's standard share sheet; review it for sensitive data before sharing.
+
+## Рабочий профиль / Work Profile (experimental)
+
+**RU:** Если на совместимом Samsung с Android 15+ уже настроен один поддерживаемый рабочий профиль, включите тестовую автоматизацию в Настройки → Автоматизация → Рабочий профиль (тест). Приостановка профиля может активировать Phantom; возобновление завершает только сеанс, запущенный этим сценарием. По умолчанию выключено. Phantom не создаёт профиль и не управляет корпоративными приложениями.
+
+**EN:** On a compatible Samsung running Android 15+ with an existing supported single managed profile, optionally enable the experimental Work Profile automation under Settings → Automation. A newly paused profile can activate Phantom, and resuming it restores only the session owned by this scenario. Off by default. Phantom does not create or manage the corporate profile.
 
 ## Shizuku и восстановление / Shizuku and recovery
 
@@ -59,4 +77,4 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 
 **EN:** During active sessions or outstanding recovery, a single foreground service observes SIM/eSIM, access and modem state when Android allows it. A saved ON flag is not proof of protection. SIM changes can restore cellular availability; a saved OFF can resume when the compatible original SIM returns. Unknown diagnostic values do not prove an IMS service or calls are disabled. Do not rely on Phantom for emergency availability.
 
-[FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md) · [0.3.67 feature overview](releases/v0.3.67.md) · [0.3.73 call safety](releases/v0.3.73.md)
+[0.3.97 release notes](releases/v0.3.97.md) · [FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md) · [0.3.67 feature overview](releases/v0.3.67.md) · [0.3.73 call safety](releases/v0.3.73.md)
