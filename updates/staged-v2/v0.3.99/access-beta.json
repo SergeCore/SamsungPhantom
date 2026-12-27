@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.sergecore.phantom.accessbeta",
+  "versionCode": 399,
+  "versionName": "0.3.99-access-beta.103",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/SergeCore/SamsungPhantom/releases/download/v0.3.99/Samsung-Phantom-0.3.99-AccessBeta.apk",
+  "sha256": "94f2dca5c97bf81ed84896f45ca0157410adcc000b11cb4f2a2869a95c228447",
+  "sizeBytes": 3538293,
+  "changelogUrl": "https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.99",
+  "releaseNotes": "Исправлено отображение ожидания активации и повторных записей Guardian; улучшена обработка USSD и восстановление состояния."
+}
