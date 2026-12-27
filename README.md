@@ -111,7 +111,7 @@ See the [complete recovery and safety notes](docs/releases/v0.3.67.md) for limit
 [Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.99) · [What's changed](CHANGELOG.md)
 <!-- access-beta-download:end -->
 
-This is a public pre-release. The release page provides the APK checksum. If upgrading from a previous official Access Beta, if your build still uses the old OTA channel, install 0.3.99 manually over the existing app once to migrate to the authenticated channel. Do not uninstall. Future in-app downloads require a tap and Android installation confirmation.
+This is a public pre-release. The release page provides the APK checksum. If your previous official Access Beta still uses the old OTA channel, install 0.3.99 manually over the existing app once to migrate to the authenticated channel. Do not uninstall. Future in-app downloads require a tap and Android installation confirmation.
 
 ## Compatibility
 
