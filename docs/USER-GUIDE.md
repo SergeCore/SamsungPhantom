@@ -77,4 +77,4 @@ Settings → Appearance → Dynamic app icon. Default OFF. If enabled, ordinary 
 
 **EN:** During active sessions or outstanding recovery, a single foreground service observes SIM/eSIM, access and modem state when Android allows it. A saved ON flag is not proof of protection. SIM changes can restore cellular availability; a saved OFF can resume when the compatible original SIM returns. Unknown diagnostic values do not prove an IMS service or calls are disabled. Do not rely on Phantom for emergency availability.
 
-[0.3.97 release notes](releases/v0.3.97.md) · [FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md) · [0.3.67 feature overview](releases/v0.3.67.md) · [0.3.73 call safety](releases/v0.3.73.md)
+[Current release / Актуальная версия 0.3.99](RELEASE-STATUS.md) · [0.3.99 release notes](releases/v0.3.99.md) · [0.3.97 release notes](releases/v0.3.97.md) · [FAQ and limitations](FAQ.md) · [Verification](VERIFICATION.md) · [0.3.67 feature overview](releases/v0.3.67.md) · [0.3.73 call safety](releases/v0.3.73.md)
