@@ -105,9 +105,9 @@ Off by default. Enable it in **Settings → Appearance** if you want it. The ico
 See the [complete recovery and safety notes](docs/releases/v0.3.67.md) for limitations.
 
 <!-- access-beta-download:start -->
-## Download — 0.3.97 Access Beta
+## Download — 0.3.99 Access Beta
 
-[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.97) · [What's changed](CHANGELOG.md)
+[Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.99) · [What's changed](CHANGELOG.md)
 <!-- access-beta-download:end -->
 
 This is a public pre-release. The release page provides the APK checksum. If upgrading from a previous official Access Beta, install 0.3.97 manually over the app once to migrate to the new authenticated OTA channel. Do not uninstall. Future in-app downloads require a tap and Android installation confirmation.
