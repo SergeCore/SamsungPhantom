@@ -8,7 +8,7 @@
 
 *by Serge · SergeCore*
 
-`Samsung / One UI` · `Root or Shizuku` · `0.3.97 Access Beta` · `16 languages`
+`Samsung / One UI` · `Root or Shizuku` · `0.3.99 Access Beta` · `16 languages`
 
 [Русский](README.ru.md) · [Releases](https://github.com/SergeCore/SamsungPhantom/releases) · [Version history](CHANGELOG.md) · [Guide](docs/USER-GUIDE.md) · [Support](https://github.com/SergeCore/SamsungPhantom/issues)
 
@@ -35,7 +35,7 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 
 ## Features
 
-| Area | Available in 0.3.97 |
+| Area | Available in 0.3.99 |
 | --- | --- |
 | Network control | Samsung-focused configuration, SIM selection, physical SIM and eSIM presentation, carrier and access status |
 | Automation | Editable timer tiles, day-of-week schedules, calendar events, Tasker/MacroDroid/Automate, shortcuts, Quick Settings tile and responsive widgets |
@@ -62,7 +62,8 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 
 | Version | Highlights |
 | --- | --- |
-| [**0.3.97** — current](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.97) | Christmas update 🎄: USSD connection checks, expanded Guardian and history, experimental Work Profile automation, minor UI and stability improvements. One-time OTA channel migration. |
+| [**0.3.99** — current](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.99) | Fixed misleading unknown/pending activation status, duplicate Guardian entries and confirmed deactivation handling; improved USSD and recovery diagnostics. |
+| [0.3.97](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.97) | Christmas update 🎄: USSD connection checks, expanded Guardian and history, experimental Work Profile automation, minor UI and stability improvements. One-time OTA channel migration. |
 | [0.3.73](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.73) | Call-safe activation; opt-in deferred calendar/schedule ON after one quiet minute, countdown and accurate skipped-activation feedback. |
 | [0.3.67](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.67) | Calendar activation and end-of-event timers; authorized Shizuku auto-start and access recovery; schedule and SIM/eSIM recovery fixes; truthful background status and notifications; emergency restoration and UI stabilization. |
 | [0.3.52](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.52) | Custom timer duration, creation/editing/removal of in-app timer tiles, collapsible timer card and countdown on Home and in the notification. |
@@ -70,7 +71,7 @@ Internet calls in messaging apps are not automatically blocked. SMS and RCS beha
 | [0.3.47](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.47) | Download progress, APK verification, system installer and retry after download failure. |
 | [0.3.46](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.46) | First public release: update notifications and in-app download, optional dynamic icon, live SIM/eSIM diagnostics refresh. |
 
-The [0.3.97 release notes](docs/releases/v0.3.97.md), [0.3.73 release notes](docs/releases/v0.3.73.md), [0.3.67 feature overview](docs/releases/v0.3.67.md) and [changelog](CHANGELOG.md) distinguish public versions from internal development builds.
+The [0.3.99 release notes](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.99), [0.3.97 release notes](docs/releases/v0.3.97.md), [0.3.73 release notes](docs/releases/v0.3.73.md), [0.3.67 feature overview](docs/releases/v0.3.67.md) and [changelog](CHANGELOG.md) distinguish public versions from internal development builds.
 
 ### Screenshots
 
@@ -110,7 +111,7 @@ See the [complete recovery and safety notes](docs/releases/v0.3.67.md) for limit
 [Download the signed APK](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.99) · [What's changed](CHANGELOG.md)
 <!-- access-beta-download:end -->
 
-This is a public pre-release. The release page provides the APK checksum. If upgrading from a previous official Access Beta, install 0.3.97 manually over the app once to migrate to the new authenticated OTA channel. Do not uninstall. Future in-app downloads require a tap and Android installation confirmation.
+This is a public pre-release. The release page provides the APK checksum. If upgrading from a previous official Access Beta, if your build still uses the old OTA channel, install 0.3.99 manually over the existing app once to migrate to the authenticated channel. Do not uninstall. Future in-app downloads require a tap and Android installation confirmation.
 
 ## Compatibility
 
