@@ -16,9 +16,9 @@
 - Исправлено ложное «неизвестное ожидание» при успешной команде активации, повторные события Guardian и обработка подтверждённого выключения.
 - Fixed misleading unknown/pending activation status, duplicate Guardian entries, and confirmed deactivation handling.
 
-Access Beta: 28 days. Upgrade over the official Access Beta without uninstalling; turn Phantom off and wait for any active USSD/recovery first. Automated regression and Azure signing passed; physical acceptance across devices is still pending.
+Upgrade over the official Access Beta without uninstalling; turn Phantom off and wait for any active USSD/recovery first. Automated regression and Azure signing passed; physical acceptance across devices is still pending.
 
-Access Beta: 28 дней. Обновляйте поверх официальной Access Beta, не удаляя приложение; выключите Phantom и дождитесь завершения активного USSD/восстановления. Программные тесты и подпись Azure пройдены, проверка на реальных устройствах продолжается.
+Обновляйте поверх официальной Access Beta, не удаляя приложение; выключите Phantom и дождитесь завершения активного USSD/восстановления. Программные тесты и подпись Azure пройдены, проверка на реальных устройствах продолжается.
 
 ## [0.3.97 Access Beta](https://github.com/SergeCore/SamsungPhantom/releases/tag/v0.3.97)
 
